@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CSC 363 Final — Jesse Carr</title>
+  <style>
+    :root {
+      --bg: #faf9f6;
+      --surface: #ffffff;
+      --text: #1c1b18;
+      --muted: #5c5850;
+      --border: #e6e2da;
+      --accent: #1f4e46;
+      --accent-hover: #153832;
+      --tag-bg: #eef3f1;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    a:focus-visible,
+    button:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+      border-radius: 4px;
+    }
+
+    /* Top Navigation */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: rgba(250, 249, 246, 0.92);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-inner {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 1rem 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      font-weight: 700;
+      font-size: 1rem;
+      letter-spacing: -0.01em;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 1.25rem;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    .nav-links a:hover {
+      color: var(--text);
+    }
+
+    /* Layout Container */
+    .container {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 3rem 1.5rem 5rem;
+    }
+
+    /* Hero */
+    .hero {
+      padding-bottom: 2.5rem;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 3rem;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      background: var(--tag-bg);
+      padding: 0.3rem 0.7rem;
+      border-radius: 999px;
+      margin-bottom: 1rem;
+    }
+
+    .hero h1 {
+      font-size: clamp(2rem, 4vw, 2.85rem);
+      line-height: 1.15;
+      letter-spacing: -0.025em;
+      margin-bottom: 1rem;
+      max-width: 22ch;
+    }
+
+    .hero p {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.12rem;
+      color: var(--muted);
+      max-width: 62ch;
+    }
+
+    /* Sections */
+    .section {
+      margin-bottom: 3.5rem;
+    }
+
+    .section-header {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 1rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .section-title {
+      font-size: 1.35rem;
+      letter-spacing: -0.015em;
+    }
+
+    .section-subtitle {
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    /* Cards & Surfaces */
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.5rem;
+      transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+    }
+
+    .card-link:hover .card {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 24px rgba(28, 27, 24, 0.06);
+      border-color: #cfc9be;
+    }
+
+    /* About Me */
+    .about-card {
+      display: grid;
+      gap: 1rem;
+    }
+
+    .about-card p {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.02rem;
+      color: var(--text);
+      max-width: 70ch;
+    }
+
+    /* Manifesto Feature */
+    .manifesto-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--accent);
+      border-radius: 12px;
+      padding: 1.75rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+    }
+
+    .manifesto-card p {
+      font-family: Georgia, "Times New Roman", serif;
+      color: var(--muted);
+      max-width: 65ch;
+    }
+
+    .btn-row {
+      display: flex;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+      margin-top: 0.25rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      font-size: 0.9rem;
+      font-weight: 600;
+      padding: 0.6rem 1rem;
+      border-radius: 8px;
+      background: var(--accent);
+      color: #ffffff;
+      transition: background 0.15s ease;
+    }
+
+    .btn:hover {
+      background: var(--accent-hover);
+    }
+
+    .btn-secondary {
+      background: transparent;
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+
+    .btn-secondary:hover {
+      background: var(--bg);
+    }
+
+    /* Sprint Grid */
+    .sprint-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.25rem;
+    }
+
+    .sprint-tag {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--accent);
+      margin-bottom: 0.5rem;
+      display: block;
+    }
+
+    .sprint-card h3 {
+      font-size: 1.1rem;
+      margin-bottom: 0.5rem;
+      letter-spacing: -0.01em;
+    }
+
+    .sprint-card p {
+      font-size: 0.94rem;
+      color: var(--muted);
+      margin-bottom: 1rem;
+    }
+
+    .card-footer-links {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--accent);
+      padding-top: 0.75rem;
+      border-top: 1px solid var(--border);
+    }
+
+    .external-link {
+      font-size: 0.84rem;
+      font-weight: 500;
+      color: var(--muted);
+    }
+
+    .external-link:hover {
+      color: var(--text);
+      text-decoration: underline;
+    }
+
+    /* Footer */
+    .site-footer {
+      border-top: 1px solid var(--border);
+      padding: 2rem 1.5rem;
+      text-align: center;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    .site-footer a {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-inner">
+      <a class="brand" href="../">← Jesse Carr</a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#about">About Me</a>
+        <a href="#manifesto">Design Manifesto</a>
+        <a href="#sprints">Design Sprints</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <span class="eyebrow">CSC 363 Final Portfolio</span>
+      <h1>Design Process, Sprints &amp; Manifesto</h1>
+      <p>
+        A collection of my design sprints, reflections, and core design philosophy—bridging
+        thoughtful user experience, clear structure, and accessible web craft.
+      </p>
+    </section>
+
+    <section id="about" class="section">
+      <div class="section-header">
+        <h2 class="section-title">About Me</h2>
+      </div>
+      <div class="card about-card">
+        <p>
+          Hi, I'm Jesse Carr, a student at Davidson College exploring computer science,
+          interactive interfaces, and how design shapes clarity and usability. Across these
+          projects, I focus on turning complex ideas into intuitive, readable experiences that
+          respect the user's time and attention.
+        </p>
+      </div>
+    </section>
+
+    <section id="manifesto" class="section">
+      <div class="section-header">
+        <h2 class="section-title">Design Manifesto</h2>
+        <span class="section-subtitle">Core principles guiding my work</span>
+      </div>
+      <div class="manifesto-card">
+        <p>
+          Add a short 2–3 sentence summary of your design philosophy here—such as why clarity,
+          accessibility, iterative prototyping, and user empathy anchor your design decisions.
+        </p>
+        <div class="btn-row">
+          <!-- Update href to match your manifesto page path (e.g., manifesto.html or manifesto.md) -->
+          <a class="btn" href="manifesto.html">Read Full Manifesto →</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="sprints" class="section">
+      <div class="section-header">
+        <h2 class="section-title">Design Sprints #1–#4</h2>
+        <span class="section-subtitle">Embedded posts &amp; Medium links</span>
+      </div>
+
+      <div class="sprint-grid">
+        <article class="card sprint-card">
+          <span class="sprint-tag">Design Sprint #1</span>
+          <h3>Sprint 1 Title</h3>
+          <p>Brief summary of the problem, process, and key takeaway from Design Sprint #1.</p>
+          <div class="card-footer-links">
+            <a href="sprint-1.html">Read on site →</a>
+            <a class="external-link" href="https://medium.com/@your-handle/sprint-1" target="_blank" rel="noopener noreferrer">Medium ↗</a>
+          </div>
+        </article>
+
+        <article class="card sprint-card">
+          <span class="sprint-tag">Design Sprint #2</span>
+          <h3>Sprint 2 Title</h3>
+          <p>Brief summary of the problem, process, and key takeaway from Design Sprint #2.</p>
+          <div class="card-footer-links">
+            <a href="sprint-2.html">Read on site →</a>
+            <a class="external-link" href="https://medium.com/@your-handle/sprint-2" target="_blank" rel="noopener noreferrer">Medium ↗</a>
+          </div>
+        </article>
+
+        <article class="card sprint-card">
+          <span class="sprint-tag">Design Sprint #3</span>
+          <h3>Sprint 3 Title</h3>
+          <p>Brief summary of the problem, process, and key takeaway from Design Sprint #3.</p>
+          <div class="card-footer-links">
+            <a href="sprint-3.html">Read on site →</a>
+            <a class="external-link" href="https://medium.com/@your-handle/sprint-3" target="_blank" rel="noopener noreferrer">Medium ↗</a>
+          </div>
+        </article>
+
+        <article class="card sprint-card">
+          <span class="sprint-tag">Design Sprint #4</span>
+          <h3>Sprint 4 Title</h3>
+          <p>Brief summary of the problem, process, and key takeaway from Design Sprint #4.</p>
+          <div class="card-footer-links">
+            <a href="sprint-4.html">Read on site →</a>
+            <a class="external-link" href="https://medium.com/@your-handle/sprint-4" target="_blank" rel="noopener noreferrer">Medium ↗</a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>CSC 363 Final · <a href="../">Back to main portfolio</a></p>
+  </footer>
+</body>
+</html>
