@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Design Sprint #1 — CSC 363 Final</title>
+  <style>
+    :root {
+      --bg: #faf9f6;
+      --surface: #ffffff;
+      --text: #1c1b18;
+      --muted: #5c5850;
+      --border: #e6e2da;
+      --accent: #1f4e46;
+      --accent-hover: #153832;
+      --tag-bg: #eef3f1;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    a:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+      border-radius: 4px;
+    }
+
+    /* Top Navigation */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: rgba(250, 249, 246, 0.92);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-inner {
+      max-width: 1060px;
+      margin: 0 auto;
+      padding: 0.9rem 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      font-weight: 700;
+      font-size: 0.95rem;
+      color: var(--text);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 1.1rem;
+      font-size: 0.88rem;
+      color: var(--muted);
+      flex-wrap: wrap;
+    }
+
+    .nav-links a {
+      color: var(--muted);
+    }
+
+    .nav-links a:hover,
+    .nav-links a[aria-current="page"] {
+      color: var(--text);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    /* Article Container */
+    .article-wrap {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 2.75rem 1.5rem 4.5rem;
+    }
+
+    .article-header {
+      margin-bottom: 2.25rem;
+      padding-bottom: 1.5rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      background: var(--tag-bg);
+      padding: 0.28rem 0.75rem;
+      border-radius: 999px;
+      margin-bottom: 0.85rem;
+    }
+
+    .article-header h1 {
+      font-size: clamp(1.9rem, 4vw, 2.55rem);
+      line-height: 1.18;
+      letter-spacing: -0.025em;
+      margin-bottom: 0.75rem;
+    }
+
+    .article-subtitle {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.1rem;
+      color: var(--muted);
+      margin-bottom: 1rem;
+    }
+
+    .meta-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    .medium-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      padding: 0.35rem 0.8rem;
+      border-radius: 999px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+      font-weight: 600;
+      font-size: 0.84rem;
+    }
+
+    .medium-pill:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    /* Prose & Images */
+    .prose h2 {
+      font-size: 1.4rem;
+      letter-spacing: -0.015em;
+      margin-top: 2.25rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .prose h3 {
+      font-size: 1.12rem;
+      margin-top: 1.5rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .prose p {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.05rem;
+      line-height: 1.75;
+      color: var(--text);
+      margin-bottom: 1.25rem;
+    }
+
+    .prose ul,
+    .prose ol {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.02rem;
+      line-height: 1.7;
+      margin: 0 0 1.4rem 1.4rem;
+    }
+
+    .prose li {
+      margin-bottom: 0.5rem;
+    }
+
+    .prose blockquote {
+      border-left: 3px solid var(--accent);
+      padding: 0.25rem 0 0.25rem 1.25rem;
+      margin: 1.75rem 0;
+      font-family: Georgia, "Times New Roman", serif;
+      font-style: italic;
+      color: var(--muted);
+    }
+
+    figure {
+      margin: 2rem 0;
+      text-align: center;
+    }
+
+    figure img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      display: block;
+      margin: 0 auto;
+    }
+
+    figcaption {
+      margin-top: 0.6rem;
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+
+    /* Optional 2-Column Image Grid for Sketches / Before & After */
+    .image-pair {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1rem;
+      margin: 2rem 0;
+    }
+
+    @media (max-width: 600px) {
+      .image-pair {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .image-pair figure {
+      margin: 0;
+    }
+
+    /* Bottom Navigation */
+    .page-nav {
+      margin-top: 3rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+      font-size: 0.92rem;
+      font-weight: 600;
+    }
+
+    .site-footer {
+      border-top: 1px solid var(--border);
+      padding: 1.75rem 1.5rem;
+      text-align: center;
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-inner">
+      <a class="brand" href="index.html">← CSC 363 Overview</a>
+      <nav class="nav-links" aria-label="Sprint navigation">
+        <a href="manifesto.html">Manifesto</a>
+        <a href="sprint-1.html" aria-current="page">Sprint 1</a>
+        <a href="sprint-2.html">Sprint 2</a>
+        <a href="sprint-3.html">Sprint 3</a>
+        <a href="sprint-4.html">Sprint 4</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="article-wrap">
+    <header class="article-header">
+      <span class="eyebrow">Design Sprint #1</span>
+      <h1>Your Design Sprint #1 Title</h1>
+      <p class="article-subtitle">A one-sentence subtitle summarizing the challenge or focus of this sprint.</p>
+      <div class="meta-row">
+        <span>Jesse Carr · CSC 363</span>
+        <a class="medium-pill" href="https://medium.com/@your-handle/sprint-1" target="_blank" rel="noopener noreferrer">
+          Original post on Medium ↗
+        </a>
+      </div>
+    </header>
+
+    <article class="prose">
+      <h2>Overview &amp; Problem Space</h2>
+      <p>
+        Paste your introductory paragraphs from Medium here. Keep paragraphs concise so they read
+        smoothly on desktop and mobile screens.
+      </p>
+
+      <h2>Process &amp; Iteration</h2>
+      <p>
+        Walk through your brainstorming, sketching, prototyping, and user testing steps.
+      </p>
+
+      <!-- Single Full-Width Image Example -->
+      <figure>
+        <img src="images/sprint1-main.png" alt="Descriptive alt text for your Sprint 1 screenshot or sketch" />
+        <figcaption>Figure 1: Caption describing your prototype, wireframe, or user flow.</figcaption>
+      </figure>
+
+      <!-- Side-by-Side Image Pair Example (Delete if not needed) -->
+      <div class="image-pair">
+        <figure>
+          <img src="images/sprint1-before.png" alt="Initial sketch or early wireframe" />
+          <figcaption>Initial sketch</figcaption>
+        </figure>
+        <figure>
+          <img src="images/sprint1-after.png" alt="Refined prototype after feedback" />
+          <figcaption>Refined iteration</figcaption>
+        </figure>
+      </div>
+
+      <h2>Key Takeaways &amp; Reflection</h2>
+      <p>
+        Summarize what worked, what you would change next time, and how this sprint shaped your
+        broader design manifesto.
+      </p>
+    </article>
+
+    <nav class="page-nav" aria-label="Page navigation">
+      <a href="manifesto.html">← Previous: Design Manifesto</a>
+      <a href="sprint-2.html">Next: Design Sprint #2 →</a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <p>CSC 363 Final · Jesse Carr</p>
+  </footer>
+</body>
+</html>
