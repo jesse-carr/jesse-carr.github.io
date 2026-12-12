@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Design Sprint #1 — CSC 363 Final</title>
+  <title>Design Sprint #1: Transforming Carrburritos — Jesse Carr</title>
   <style>
     :root {
       --bg: #faf9f6;
@@ -126,7 +126,7 @@
 
     .article-subtitle {
       font-family: Georgia, "Times New Roman", serif;
-      font-size: 1.1rem;
+      font-size: 1.08rem;
       color: var(--muted);
       margin-bottom: 1rem;
     }
@@ -145,7 +145,7 @@
       display: inline-flex;
       align-items: center;
       gap: 0.35rem;
-      padding: 0.35rem 0.8rem;
+      padding: 0.35rem 0.85rem;
       border-radius: 999px;
       background: var(--surface);
       border: 1px solid var(--border);
@@ -160,85 +160,72 @@
       text-decoration: none;
     }
 
-    /* Prose & Images */
+    /* Prose */
     .prose h2 {
-      font-size: 1.4rem;
+      font-size: 1.45rem;
       letter-spacing: -0.015em;
-      margin-top: 2.25rem;
-      margin-bottom: 0.75rem;
+      margin-top: 2.5rem;
+      margin-bottom: 0.85rem;
+      padding-bottom: 0.35rem;
+      border-bottom: 1px solid var(--border);
     }
 
     .prose h3 {
-      font-size: 1.12rem;
-      margin-top: 1.5rem;
-      margin-bottom: 0.5rem;
+      font-size: 1.15rem;
+      letter-spacing: -0.01em;
+      margin-top: 1.75rem;
+      margin-bottom: 0.65rem;
+      color: var(--accent);
     }
 
     .prose p {
       font-family: Georgia, "Times New Roman", serif;
-      font-size: 1.05rem;
-      line-height: 1.75;
+      font-size: 1.04rem;
+      line-height: 1.76;
       color: var(--text);
-      margin-bottom: 1.25rem;
+      margin-bottom: 1.2rem;
     }
 
-    .prose ul,
-    .prose ol {
+    .prose ul {
       font-family: Georgia, "Times New Roman", serif;
-      font-size: 1.02rem;
+      font-size: 1.01rem;
       line-height: 1.7;
       margin: 0 0 1.4rem 1.4rem;
     }
 
     .prose li {
+      margin-bottom: 0.55rem;
+    }
+
+    .sketch-note {
+      font-size: 0.9rem;
+      font-style: italic;
+      color: var(--muted);
+      margin-bottom: 1rem;
+    }
+
+    .callout-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--accent);
+      border-radius: 0 10px 10px 0;
+      padding: 1.15rem 1.35rem;
+      margin: 1.5rem 0;
+    }
+
+    .callout-card h4 {
+      font-size: 1rem;
+      margin-bottom: 0.35rem;
+      color: var(--text);
+    }
+
+    .callout-card p {
+      font-size: 0.96rem;
       margin-bottom: 0.5rem;
     }
 
-    .prose blockquote {
-      border-left: 3px solid var(--accent);
-      padding: 0.25rem 0 0.25rem 1.25rem;
-      margin: 1.75rem 0;
-      font-family: Georgia, "Times New Roman", serif;
-      font-style: italic;
-      color: var(--muted);
-    }
-
-    figure {
-      margin: 2rem 0;
-      text-align: center;
-    }
-
-    figure img {
-      max-width: 100%;
-      height: auto;
-      border-radius: 10px;
-      border: 1px solid var(--border);
-      display: block;
-      margin: 0 auto;
-    }
-
-    figcaption {
-      margin-top: 0.6rem;
-      font-size: 0.86rem;
-      color: var(--muted);
-    }
-
-    /* Optional 2-Column Image Grid for Sketches / Before & After */
-    .image-pair {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 1rem;
-      margin: 2rem 0;
-    }
-
-    @media (max-width: 600px) {
-      .image-pair {
-        grid-template-columns: 1fr;
-      }
-    }
-
-    .image-pair figure {
-      margin: 0;
+    .callout-card p:last-child {
+      margin-bottom: 0;
     }
 
     /* Bottom Navigation */
@@ -281,50 +268,177 @@
   <main class="article-wrap">
     <header class="article-header">
       <span class="eyebrow">Design Sprint #1</span>
-      <h1>Your Design Sprint #1 Title</h1>
-      <p class="article-subtitle">A one-sentence subtitle summarizing the challenge or focus of this sprint.</p>
+      <h1>Transforming Carrburritos</h1>
+      <p class="article-subtitle">Renovating the Homepage &amp; Employment pages across Smartwatch, Laptop, and Large Multi-Touch Displays.</p>
       <div class="meta-row">
-        <span>Jesse Carr · CSC 363</span>
-        <a class="medium-pill" href="https://medium.com/@your-handle/sprint-1" target="_blank" rel="noopener noreferrer">
+        <span>Melissa, Daniela, and Jesse · CSC 363</span>
+        <a class="medium-pill" href="https://medium.com/@jecarr/design-sprint-1-transforming-carrburritos-40313a009dfd?sharedUserId=jecarr" target="_blank" rel="noopener noreferrer">
           Original post on Medium ↗
         </a>
       </div>
     </header>
 
     <article class="prose">
-      <h2>Overview &amp; Problem Space</h2>
+      <h2>Overview</h2>
       <p>
-        Paste your introductory paragraphs from Medium here. Keep paragraphs concise so they read
-        smoothly on desktop and mobile screens.
+        In this design sprint, Melissa, Daniela, and Jesse focused on the renovation of the Homepage &amp; Employment pages on the Carrburritos Taqueria website. Our renovation was centered around 3 screens: a smartwatch (Apple Watch), Laptop/Desktop, &amp; a Large Multi-Touch Display. Our goal throughout this sprint was to ensure a smooth user experience for our specified audience regardless of screens.
       </p>
 
-      <h2>Process &amp; Iteration</h2>
+      <h2>Understanding Our Users</h2>
       <p>
-        Walk through your brainstorming, sketching, prototyping, and user testing steps.
+        The demographic we decided to center our renovation on are adults between the age of 30–65+ looking for good food and a good time. We chose this specific range after looking into the age demographic at Carrboro, NC and the median age was 33.4 years (as per Data Commons by Google). Also after looking into some testimonials and images of people going to Carrburritos, there seems to be a lot of middle-aged people and families at the establishment so we felt as though this specific demographic best represents them.
+      </p>
+      <p>
+        This demographic isn’t simply visiting for a quick bite; they’re choosing Carrburritos as a destination for an evening out. Whether that’s a date, a night with friends, or unwinding after work, Carrburritos regards itself as the perfect place for that. What they need from the site is a fast sense of the experience: quality food, a strong drink menu and an atmosphere that feels worth the trip. With that in mind we decided to make our pages highlight what makes Carrburritos what it is: the experience. Carrburritos has been around since 1997 and is nearing its 30th anniversary so it is very evident that they have achieved great success at their respective locations. We want our design to let the users know what has made Carrburritos successful and when they enter into the restaurant, the establishment will do the talking.
       </p>
 
-      <!-- Single Full-Width Image Example -->
-      <figure>
-        <img src="images/sprint1-main.png" alt="Descriptive alt text for your Sprint 1 screenshot or sketch" />
-        <figcaption>Figure 1: Caption describing your prototype, wireframe, or user flow.</figcaption>
-      </figure>
+      <h2>Mood Board</h2>
+      <p>
+        To get an idea of what goes into a food/restaurant webpage and also ensure consistency throughout our screens, we created a mood board as a guide for our design. We referred to bigger chains like Qdoba, Chipotle, &amp; Cava to see how they go about highlighting their main attractions to lure consumers into purchasing their respective products. We also decided to go with a color palette of teal, purple, cream, &amp; ink as those colors are reflected in Carrburritos’ logo and we wanted to choose warm and homey colors that give a cozy/family vibe when entering the webpage. For font, we decided on Montserrat and Times New Roman as those are both very clean and easy to read fonts. Lastly, for UI components, we’ll be using rounded edges for buttons, subtle zoom-in on hover for images, airy/generous whitespace for spacing, and outline style for icons to match the buttons.
+      </p>
 
-      <!-- Side-by-Side Image Pair Example (Delete if not needed) -->
-      <div class="image-pair">
-        <figure>
-          <img src="images/sprint1-before.png" alt="Initial sketch or early wireframe" />
-          <figcaption>Initial sketch</figcaption>
-        </figure>
-        <figure>
-          <img src="images/sprint1-after.png" alt="Refined prototype after feedback" />
-          <figcaption>Refined iteration</figcaption>
-        </figure>
+      <h2>Smart Watch Sketches</h2>
+
+      <h3>Homepage Sketches</h3>
+      <ul>
+        <li><strong>Home 1:</strong> Here we have the Carrburritos logo, tweaked a little from the original, with there being an “OPEN” text box in the center of the watch and Carrburritos’ hours on that given date. You also have a directions button that will allow the user to get directions to the respective Carrburritos location. There’s also some floral design incorporated in this sketch, taking inspiration from the flowers in the original logo.</li>
+        <li><strong>Home 2:</strong> Here we swapped out the Carrburritos logo with the slogan “Good Food Great Times” and the notification of hours still has the “OPEN” text but instead of the specific number of hours, it’s simply “Open ’til 10pm.” There are two small buttons, “Call” &amp; “Directions,” the user can press and either call the respective location or get directions. There is still floral design in this sketch.</li>
+        <li><strong>Home 3:</strong> This sketch doesn’t have any logo or slogan but rather goes right into notifying the user that it’s “OPEN” with some confetti on each side. There’s a return to displaying the specific number of hours in this sketch “11am–10pm tonight” and there’s a removal of the directions button with the call button being much bigger.</li>
+        <li><strong>Home 4:</strong> Here the watch is going back to the “OPEN till 10pm” notification with also a return of the Directions button, but now this sketch includes a “Margarita of the Month” and an image of the respective margarita. Since the restaurant has award-winning margaritas, we felt like it would be a cool addition to entice the user with one of its premier items.</li>
+        <li><strong>Home 5:</strong> Carrburritos’ logo returns to this sketch with an addition of a small taco picture. Once again there’s the “OPEN” text and specific location hours “11am–10pm.” The bottom of the watch includes “Call” and “Directions” buttons with there being telephone and arrow symbols in each of the buttons, respectively.</li>
+      </ul>
+
+      <h3>Employment Sketches</h3>
+      <ul>
+        <li><strong>Employment 1:</strong> In this sketch the most eye-popping piece is the “NOW HIRING!” text. In smaller font, it follows with “Be part of the family” and an Apply Now button that would take the user to Carrburritos’ application page on their iPhone. This sketch also has floral design in the screen’s background.</li>
+        <li><strong>Employment 2:</strong> At the top of this sketch is Carrburritos’ logo with once again the “NOW HIRING” at the center, with some confetti on its sides. The bottom of the screen has the Apply button.</li>
+        <li><strong>Employment 3:</strong> This sketch is even more straight to the point as we have “NOW HIRING” text in a centered circle with confetti on its sides and the Apply button on the bottom.</li>
+        <li><strong>Employment 4:</strong> This sketch switches it up a bit with the top of the screen stating “Work Good Times” and confetti on each of its sides. The center of the screen has a taco picture followed with the “NOW HIRING” text, though a little smaller compared to previous sketches. The sketch ends with an “Apply Now” clickable button.</li>
+        <li><strong>Employment 5:</strong> This sketch centers on the community themes behind Carrburritos as the town of Carrboro, NC is the centerpiece of this sketch. Continuing with that theme, the “NOW HIRING” text is curved and followed with the phrase “Join the Carrburritos family.” It rounds out with the clickable Apply Now button, displaying a clear purpose of attraction for the user to go out and apply to the restaurant.</li>
+      </ul>
+
+      <h3>Paper Prototypes &amp; Classmate Testing</h3>
+      <p>
+        Our Apple Watch prototype followed strict design principles: glanceable, single-tap or crown operation, no scrolling, with one goal—answering “should we go, and can we get in” fast. The home screen led with open/closed status and hours in the biggest text, one tap to call or get directions, and an optional rotating highlight like margarita of the month, deliberately skipping the full menu since it’d be unreadable at that size. The employment screen mirrored this: a yes/no on hiring, one tap to open the application, and no job details, since the watch should prompt further looking, not reading. These principles guided all 30 sketches as we tested styles before synthesizing Home 1 and Employment 5 into our final prototype. Melissa tested it with Rafae, who confirmed it needed no major changes but required ruthless prioritization. Classmates agreed, and the one open question—what “Directions” would do—led us to add a GPS-based directions screen as per class presentation suggestions.
+      </p>
+      <p>
+        Testing the Apple Watch prototype confirmed that micro-display interactions must remain hyper-focused and straight to the point; peers noted that prioritizing immediate information, such as open hours, location, and a direct action to call or get directions, highlighted key decision-making data far better than attempting to display a dense menu.
+      </p>
+
+      <h2>Desktop/Laptop Sketches</h2>
+
+      <h3>Homepage Sketches</h3>
+      <p class="sketch-note">Ordered from top left to right (Homepage 2 is top middle, and so on).</p>
+      <ul>
+        <li><strong>Homepage 1:</strong> In this opening sketch we start off with a top row of the Carrburritos logo and navigation links “Home,” “Menu,” “About,” &amp; “Contact” to navigate about the webpage. Then you have a slideshow that showcases the various foods/decor/aspects of the Carrburritos location. The third row splits itself in two with the left inviting the user to order from either restaurant with persuasive language “Hungry? Order Now” and it’s nicely complemented with food to continue to entice the user. Following this is a row highlighting Carrburritos’ Award-winning Margaritas and a row that shares some insight on Carrburritos’ story in its “About Us” section. The final row invites the user to head to the Employment page with the words “Want to join our team” with an arrow indicator. It is followed with a footer that includes Carrburritos’ “Made Before Your Very Eyes” logo and other restaurant info.</li>
+        <li><strong>Homepage 2:</strong> The top row in this sketch keeps the Carrburritos logo, now centered, and the navigation links are contained in a hamburger clicker that would expand when clicked on. In this section, there’s a slideshow that showcases all the aspects of the restaurant. The rest of the rows are the same as the previous sketch.</li>
+        <li><strong>Homepage 3:</strong> The header in this sketch once again has the Carrburritos logo centered, while the “Home,” “Menu,” “About,” &amp; “Contact” navigation links return with the first two to the left of the logo and the other two on the right. It is followed with either a slideshow or video montage of Carrburritos’ cuisine. In this next row, the user has the option of picking between Appetizers, Entrees, and Sides + Extras, and upon clicking on one of these menu items, the website will show food that falls under that category. In this example, the user has selected Appetizers and can see Ceviche, Guac + Chips, and Queso + Chips, followed with a clickable Order Now button. This ends with the About Us section and the footer at the bottom.</li>
+        <li><strong>Homepage 4:</strong> The header of this sketch is the same as Homepage 2 and the image/video montage of Homepage 3 returns. The next row changes it up a little bit with the left side having a slideshow of food and the right side opening with “Come try it out!” enticing the user to Order Now with an arrow. This sketch continues with the About Us section with a display of awards, hinting at the award-winning margaritas. It ends with the footer.</li>
+        <li><strong>Homepage 5:</strong> The final homepage sketch is the same as Homepage 3 with the only difference being the header. The Carrburritos logo is centered and we have the hamburger menu once again on the right.</li>
+      </ul>
+
+      <h3>Employment Sketches</h3>
+      <p class="sketch-note">Ordered from top left to right (Employment 2 is top middle, and so on).</p>
+      <ul>
+        <li><strong>Employment 1:</strong> This sketch starts off with the Carrburritos logo on the top left and the hamburger menu on the top right where the menu will expand with the navigation links when clicked. The first row immediately brings our user in with “Join Our Team” text in the center, followed with a “Why Carrburritos?” section. In this section, there are three employees giving testimonials explaining their reasons for working at the restaurant hoping to entice the user. Next we have a small About Us section in case the user wants to learn more about Carrburritos’ story. This is followed with another section split into two, with the left being a “Benefits” section describing the job benefits at the restaurant and the right being a gallery of open positions the user can apply to. The sketch ends with the footer at the bottom.</li>
+        <li><strong>Employment 2:</strong> Here the restaurant logo stays on the top left and on the top right are the navigation links expanded. Once again the sketch opens with “Join our Team” but the next row is the Benefits section expanded with a lot more space. The following section is “Available Jobs” where the user can scroll to see what’s open. The sketch ends with a footer.</li>
+        <li><strong>Employment 3:</strong> The header now has the Carrburritos logo centered with the hamburger menu back at the top right. Like the last two sketches, we have the “Join Our Team” section, now accompanied by an illustration representing employees at the restaurant. This is followed by the available jobs the restaurant offers in a much bigger gallery layout so the user can see all jobs at once. Once again the sketch ends with the footer.</li>
+        <li><strong>Employment 4:</strong> This sketch is practically the same as Employment 1, with the only difference being the removal of the Benefits tab and giving more room to the “Available Jobs” section.</li>
+        <li><strong>Employment 5:</strong> The final sketch takes inspiration from the first two sketches with the header, “Join Our Team,” &amp; “Available Jobs” section being from Employment 2 and the “Why Carrburritos?” section from Employment 1.</li>
+      </ul>
+
+      <h3>Paper Prototypes &amp; Classmate Testing</h3>
+      <p>
+        For the laptop prototype, testing revealed critical structural improvements: evaluators pointed out that showcasing the entire menu on the homepage created unnecessary clutter, suggested swapping the placement of the “About Us” and “Join Our Team” callouts, and recommended adopting a catchier tagline to drive employment interest.
+      </p>
+      <p>Daniela tested her prototypes with a peer and kept the following testing highlights in mind for her Figma prototypes:</p>
+      <ul>
+        <li>Questioned having the whole menu on the homepage</li>
+        <li>Asked what the margaritas callout links to</li>
+        <li>Suggested “Join Our Team” should use a catchier saying</li>
+        <li>Liked the employee page layout</li>
+        <li>Felt the design resonated well with families</li>
+      </ul>
+
+      <h2>Large Multi-Touch Display</h2>
+
+      <h3>Homepage Sketches</h3>
+      <ul>
+        <li><strong>Homepage 1:</strong> The header starts off with the Carrburritos logo and we have three sections from left to right. The first section opens with Carrburritos’ motto “Fresh. Flavorful. Family-Owned.” and the background includes a montage of people socializing at the restaurant. At the bottom of that column is a clickable About Us button where the user can learn more about the restaurant. The next column highlights the Menu with “From our Award-Winning Margaritas to our tasty Tostadas, we got it all!” This section has a montage of Carrburritos’ cooking and at the bottom is an Order Now button. The final column shows Carrburritos’ two locations with the Davidson logo at the top and the Carrboro location at the bottom, both with images of the respective locations. When the user hovers over each column, it expands for added interactivity.</li>
+        <li><strong>Homepage 2:</strong> We start off with the Carrburritos logo at the header and see a section cut diagonally. In this section, there’s once again the “Fresh. Flavorful. Family-Owned.” motto along with text giving a brief rundown of Carrburritos: “Carrburritos is a California-style taqueria featuring fresh and sophisticated flavors served in generous portions made daily on location.” To the right of the section are five images showcasing different parts of the menu: “Appetizers,” “Burritos,” “Tostadas,” “Quesadillas,” &amp; “Margaritas.” Each item has associated food imagery that users can hover over and click to see more.</li>
+        <li><strong>Homepage 3:</strong> The header stays the same from the previous two sketches, and in the center of this screen is Carrburritos’ “Made Before Your Very Eyes” logo, highlighting fresh ingredients and fresh food. Around the logo are four pieces of info: “Fresh. Flavorful. Family Owned.” at top left, daily hours and location specials at top right, the Menu at bottom left, and catering info at bottom right.</li>
+        <li><strong>Homepage 4:</strong> The header is the same, with a new slogan right below it: “Fresh Food with a funky vibe.” The first section is “Specials/Popular Items” showing what’s popular on the menu with click-to-learn-more interaction. The next section is “Locations” with images of the Davidson and Carrboro locations, followed by a News section for important updates on Carrburritos.</li>
+        <li><strong>Homepage 5:</strong> The header now includes both the Carrburritos logo and all the navigation links from the original website. The “Fresh. Flavorful. Family Owned.” motto returns, and at the center of the screen is a rolling gallery of Carrburritos’ attractions—such as “Award-Winning Margaritas” and “Incredible Salsas”—with left/right arrow controls, followed by a description of Carrburritos and an Order Now button at the bottom.</li>
+      </ul>
+
+      <h3>Employment Sketches</h3>
+      <p class="sketch-note">Ordered from top left to right (Employment 2 is top middle, and so on).</p>
+      <ul>
+        <li><strong>Employment 1:</strong> This sketch starts off with the Carrburritos logo as a header and splits the page between the two locations so the user knows what the restaurant is looking for in each location. For Carrboro, there’s an announcement about the new location opened in Carr Mill at the top, followed by a breakdown of available positions at each location.</li>
+        <li><strong>Employment 2:</strong> For this sketch Carrburritos’ “Made Before Your Very Eyes” logo is back at the center with job info arranged around it: “We’re Hiring” with the Carr Mill announcement at the top, hiring benefits on the left, open positions on the right, and an embedded “Apply Today!” callout at the bottom.</li>
+        <li><strong>Employment 3:</strong> Here we have a welcoming section stating “Join Our Family!” followed by “We’re still growing and we want YOU to be a part of it.” Alongside the Carr Mill announcement is a gallery of all available positions found on the job application, revealing further job details on hover, with a clickable Apply Now button at the bottom.</li>
+        <li><strong>Employment 4:</strong> This sketch entices users to apply via photos. The screen is split in half with the left showing photos of Carrburritos staff working together and hanging out, signaling a vibrant community, while the right features “Join The Family!”, the Carr Mill announcement, and a bordered Apply Now button.</li>
+        <li><strong>Employment 5:</strong> The final sketch features the header with the logo and all navigation links, followed by a large Employment heading and the Carr Mill announcement. The next section arranges the staff community showcase horizontally, rounding off with a clickable Apply Today! button.</li>
+      </ul>
+
+      <h3>Paper Prototypes &amp; Classmate Testing</h3>
+      <p>
+        Jesse took inspiration from his Homepage 2 &amp; Employment 3 sketches, combining the diagonal layout on the Homepage with the gallery of available positions on the Employment page. On the Homepage, the header holds the logo and navigation links while the diagonal section showcases the “Fresh. Flavorful. Family-Owned.” slogan, a low-opacity montage of cooking and community at Carrburritos, and the Welcome statement. The right side highlights the Davidson/Carrboro locations, featured menu items, and the Order Now button.
+      </p>
+      <p>
+        For Employment, the header includes all navigation links above a hook stating “Come Join Our Family!” with an image of staff in the background, the Carr Mill announcement, and an interactive available-positions gallery that reveals details on hover, ending with a clickable Apply Now button.
+      </p>
+      <p>
+        Rafae tested Jesse’s prototype and really liked it, though he initially wondered whether the diagonal section might obstruct usability for families and adults in their 30s/40s. Once Jesse clarified that the background montage used low opacity purely as a visual aesthetic, Rafae agreed it worked well and no immediate edits were needed prior to moving into Figma.
+      </p>
+
+      <h2>Figma Prototypes</h2>
+      <p>
+        Following our paper prototyping and user testing phase, we built three interactive high-fidelity prototypes in Figma to demonstrate how our redesigned Carrburritos experience scales across form factors:
+      </p>
+
+      <div class="callout-card">
+        <h4>Smart Watch</h4>
+        <p>Designed for quick, glanceable decision-making on the go.</p>
+        <p><strong>Key Features:</strong> Quick status (Open/Closed), 1-tap calling/directions, and streamlined hiring notification.</p>
       </div>
 
-      <h2>Key Takeaways &amp; Reflection</h2>
+      <div class="callout-card">
+        <h4>Laptop Display</h4>
+        <p>Designed for detailed exploration with a mouse or trackpad.</p>
+        <p><strong>Key Features:</strong> Featured menu carousel, dedicated margarita highlights, and a full employment overview with benefits and job listings.</p>
+      </div>
+
+      <div class="callout-card">
+        <h4>Large Multi-Touch Display</h4>
+        <p>Designed for large-scale, wall-mounted interactive touch &amp; pen engagement.</p>
+        <p><strong>Key Features:</strong> Dual-location browsing (Davidson vs. Carrboro), side-by-side menu comparisons, and prominent interactive callouts.</p>
+      </div>
+
+      <h2>AI Usage Statement</h2>
+      <p>In accordance with the course’s Yellow Light AI policy, our team disclosed the AI tools used throughout this design sprint:</p>
+      <ul>
+        <li><strong>Melissa:</strong> Used ChatGPT to generate a custom floral image for the Apple Watch prototype, matching the color palette and aesthetic of the Carrburritos logo, and used Canva to remove the background from the Carrburritos logo asset for use across the high-fidelity screens.</li>
+        <li><strong>Daniela:</strong> Used Gemini to erase text from an image and Claude to create filler text. Used the AI chatbot built into Figma to guide her through adding hover features and connecting pages.</li>
+        <li><strong>Jesse:</strong> Utilized the Figma chatbot to assist in creating hover effects in the homepage (location pop-ups) and the employment page (available positions hover effect).</li>
+        <li><strong>Compliance Check:</strong> No AI tools were used to draw the initial ideation sketches, run user testing sessions, or generate high-fidelity screen layouts automatically. All 30 concept sketches, paper prototype testing sessions, and Figma layout decisions represent our team’s authentic human work. AI was used strictly for asset editing and interaction troubleshooting, not for core design or content decisions.</li>
+      </ul>
+
+      <h2>Feedback &amp; Conclusion</h2>
       <p>
-        Summarize what worked, what you would change next time, and how this sprint shaped your
-        broader design manifesto.
+        We ended this project by presenting our final Figma prototypes to Dr. Williams and peers. Over the course of our sketching and prototyping process, we worked hard to cover users’ needs and present an ideal final product. While the final product was received well generally, we discovered that there were issues that we had never considered or features that were not received well.
+      </p>
+      <p>
+        For our large multi-touch display prototype, the main issue that we never even thought about was the accessibility of the display for individuals of all heights. If it is a large multi-touch display, it is meant for individuals to come up to the screen and interact with it. Our prototype was visualized in the traditional laptop format with a menu bar at the top, which was a problem if the prototype was meant to be accessible for everyone. Adding onto this issue, we had to reorganize the information in order to make the menu and ordering options reachable. For our edits, we changed the menu from the top to the bottom, and added color and button features to make them more visible to the user. We also removed the diagonally cut section that featured a montage of Carrburritos food, deciding that if the main goal was to make the large screen easy to use and accessible to users, that section took up too much space. We reorganized the menu options and Order Now button to the bottom in a horizontal line so that users could easily reach for them and select them.
+      </p>
+      <p>
+        For our laptop prototype, the main issue was the misrepresentation of information. We originally thought of highlighting different pages on the homepage, such as the employment page, where the user would click on the Apply button and be transferred to the employment page to learn more about working with Carrburritos and possibly applying for a position. This was misrepresented because the word “Apply” on the button made our peers think they would immediately be redirected to a Google Form to apply for a position. In addition to this, we connected the homepage and employment page by clicking on the words “Join Our Family,” which confused peers on how that navigation would be discoverable, as it had been wired mainly for fast navigation during the presentation. Another issue was highlighting the phrase “Award-Winning Margaritas” from the original website to garner attention from adults and families—based on feedback, highlighting it led users to think they could click directly on that section to order a margarita. To resolve these problems, we first edited the Apply button to say “Learn More,” which better reflects where the user is taken. Next, we added an “Order Now” button to the margarita section to accommodate users wanting to order a margarita after seeing it highlighted, and we added hover states to both buttons to make it clear they are clickable. In the future, with no time constraints and deeper Figma experience, we would add more interactivity on the website and refine the typography and color hierarchy further.
+      </p>
+      <p>
+        The Apple Watch prototype was the most well received out of all prototypes. Its simplicity and large accessible buttons made it a strong design. The only comment was a question on what the Directions button would lead to. Our original idea was to have it connected to the user’s phone, where tapping the button would open directions to the nearest Carrburritos on their phone. While workable, it relied on users having their phones on hand rather than using the Apple Watch’s built-in capabilities. Dr. Williams suggested using the Apple Watch’s native GPS turn-by-turn directions feature. When editing our prototype, we added another screen demonstrating this feature so that users can tap the Directions button and immediately receive guidance to the nearest Carrburritos. While screen real estate is limited on an Apple Watch, exploring additional glanceable features would be a great next step.
+      </p>
+      <p>
+        Overall, this design sprint taught us many things about designing a product and user experience. At the start, we gathered to think about our user and what they would need on the final product for them to have a great experience with it. We successfully conveyed our ideas with some features, went back to the drawing board for others, and uncovered accessibility and affordance issues we hadn’t initially considered. This taught us to be more intentional with every element we place in a prototype and to carefully evaluate how real users perceive and interact with each screen.
       </p>
     </article>
 
