@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Design Sprint #4 — CSC 363 Final</title>
+  <title>Design Sprint #4: Redesigning Seemingly Overzealous &amp; Carolina Cones — Jesse Carr</title>
   <style>
     :root {
       --bg: #faf9f6;
@@ -126,7 +126,7 @@
 
     .article-subtitle {
       font-family: Georgia, "Times New Roman", serif;
-      font-size: 1.1rem;
+      font-size: 1.08rem;
       color: var(--muted);
       margin-bottom: 1rem;
     }
@@ -145,7 +145,7 @@
       display: inline-flex;
       align-items: center;
       gap: 0.35rem;
-      padding: 0.35rem 0.8rem;
+      padding: 0.35rem 0.85rem;
       border-radius: 999px;
       background: var(--surface);
       border: 1px solid var(--border);
@@ -160,85 +160,48 @@
       text-decoration: none;
     }
 
-    /* Prose & Images */
+    /* Prose */
     .prose h2 {
-      font-size: 1.4rem;
+      font-size: 1.45rem;
       letter-spacing: -0.015em;
-      margin-top: 2.25rem;
-      margin-bottom: 0.75rem;
+      margin-top: 2.5rem;
+      margin-bottom: 0.85rem;
+      padding-bottom: 0.35rem;
+      border-bottom: 1px solid var(--border);
     }
 
     .prose h3 {
-      font-size: 1.12rem;
-      margin-top: 1.5rem;
-      margin-bottom: 0.5rem;
+      font-size: 1.15rem;
+      letter-spacing: -0.01em;
+      margin-top: 1.75rem;
+      margin-bottom: 0.55rem;
+      color: var(--accent);
     }
 
     .prose p {
       font-family: Georgia, "Times New Roman", serif;
-      font-size: 1.05rem;
-      line-height: 1.75;
+      font-size: 1.04rem;
+      line-height: 1.76;
       color: var(--text);
-      margin-bottom: 1.25rem;
+      margin-bottom: 1.2rem;
     }
 
-    .prose ul,
-    .prose ol {
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: 1.02rem;
-      line-height: 1.7;
-      margin: 0 0 1.4rem 1.4rem;
-    }
-
-    .prose li {
-      margin-bottom: 0.5rem;
-    }
-
-    .prose blockquote {
-      border-left: 3px solid var(--accent);
-      padding: 0.25rem 0 0.25rem 1.25rem;
-      margin: 1.75rem 0;
-      font-family: Georgia, "Times New Roman", serif;
-      font-style: italic;
-      color: var(--muted);
-    }
-
-    figure {
-      margin: 2rem 0;
-      text-align: center;
-    }
-
-    figure img {
-      max-width: 100%;
-      height: auto;
-      border-radius: 10px;
+    .persona-card {
+      background: var(--surface);
       border: 1px solid var(--border);
-      display: block;
-      margin: 0 auto;
+      border-left: 4px solid var(--accent);
+      border-radius: 0 10px 10px 0;
+      padding: 1.2rem 1.4rem;
+      margin: 1.25rem 0 1.65rem;
     }
 
-    figcaption {
-      margin-top: 0.6rem;
-      font-size: 0.86rem;
-      color: var(--muted);
+    .persona-card p {
+      font-size: 0.99rem;
+      margin-bottom: 0.85rem;
     }
 
-    /* Optional 2-Column Image Grid for Sketches / Before & After */
-    .image-pair {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 1rem;
-      margin: 2rem 0;
-    }
-
-    @media (max-width: 600px) {
-      .image-pair {
-        grid-template-columns: 1fr;
-      }
-    }
-
-    .image-pair figure {
-      margin: 0;
+    .persona-card p:last-child {
+      margin-bottom: 0;
     }
 
     /* Bottom Navigation */
@@ -280,56 +243,379 @@
 
   <main class="article-wrap">
     <header class="article-header">
-      <span class="eyebrow">Design Sprint #3</span>
-      <h1> Design Sprint #3 Title</h1>
-      <p class="article-subtitle">A one-sentence subtitle summarizing the challenge or focus of this sprint.</p>
+      <span class="eyebrow">Design Sprint #4</span>
+      <h1>A Sweet Surprise: Redesigning Seemingly Overzealous &amp; Carolina Cones</h1>
+      <p class="article-subtitle">Crafting user-centered web redesigns for two North Carolina ice cream shops—Seemingly Overzealous and Carolina Cones.</p>
       <div class="meta-row">
-        <span>Jesse Carr · CSC 363</span>
-        <a class="medium-pill" href="https://medium.com/@your-handle/sprint-1" target="_blank" rel="noopener noreferrer">
+        <span>Jesse Carr, Melissa, Daniela, &amp; TBC · CSC 363</span>
+        <a class="medium-pill" href="https://medium.com/@jecarr/a-sweet-surprise-redesigning-seemingly-overzealous-carolina-cones-e287fa4d25e3?sharedUserId=jecarr" target="_blank" rel="noopener noreferrer">
           Original post on Medium ↗
         </a>
       </div>
     </header>
 
     <article class="prose">
-      <h2>Overview &amp; Problem Space</h2>
+      <h2>Introduction</h2>
       <p>
-        Paste your introductory paragraphs from Medium here. Keep paragraphs concise so they read
-        smoothly on desktop and mobile screens.
+        Ice cream is by far one of the most popular desserts and it’s hard to imagine a world without it. From Vanilla to Cookies n’ Cream to Rocky Road, the flavors are endless and there’s so much you can do with it. Now think about your favorite ice cream place. What makes it your favorite? Of course, the ice cream has to be good in order for it to be your favorite, but think about the things that draw you in—the look, the aesthetic, the feelings, their workers, etc. There’s so many things that make it the place. In this Design Sprint, we are going to explore those aspects in two different ice cream shops in NC: Seemingly Overzealous (SO) &amp; Carolina Cones (CC). Using this info, we will design webpages for the two shops that highlight their qualities and cater to their respective communities.
       </p>
 
-      <h2>Process &amp; Iteration</h2>
+      <h2>Background</h2>
+
+      <h3>Seemingly Overzealous</h3>
       <p>
-        Walk through your brainstorming, sketching, prototyping, and user testing steps.
+        “Seemingly Overzealous is a reminder to honor all those emotions, big or small, and to connect with others authentically and intentionally.” That is what Garrett and Jess, the founders &amp; co-owners of SO, describe to be the purpose of their ice cream shop, and you can see that it’s emulated through their website and products. When we first explored SO’s webpage we were immediately struck by the vibrant color selection, curved/wavy text, &amp; their unique ice cream flavors. Their product is explicitly defined by two phrases: “ice cream for all” and “it’s always dairy, egg &amp; gluten free.” These phrases along with the aforementioned qualities showcase a very welcoming and inclusive shop on their website.
+      </p>
+      <p>
+        We decided to check out the shop for ourselves to see if the themes presented held true, and it absolutely did. The vibrant colors carried over to the shop and there was a homey vibe to the place. The staff that served us was very welcoming and allowed us to sample as many flavors as we wanted before we made a final decision. You can also play a few board games that the shop offers.
       </p>
 
-      <!-- Single Full-Width Image Example -->
-      <figure>
-        <img src="images/sprint1-main.png" alt="Descriptive alt text for your Sprint 1 screenshot or sketch" />
-        <figcaption>Figure 1: Caption describing your prototype, wireframe, or user flow.</figcaption>
-      </figure>
+      <h3>Carolina Cones</h3>
+      <p>
+        Despite Carolina Cones’ webpage not being fully fleshed out, there’s an established sense of self displayed through its webpage. The various pictures of the shop, its amenities for children, and the Garden Center highlight what has defined Carolina Cones since its founding. We were unable to visit Carolina Cones as the shop is closed for the winter season, but looking at the photos we noticed a nostalgic and “retro” vibe with the store. They also hold a special place for children in their hearts with all the amenities that children can play on. In terms of their product, it is very diverse with them serving a wide variety of ice cream. From a Snickers X-TREME Boat to Crushed Oreos Razzle, there’s an endless amount of options to choose from. It differs from Seemingly Overzealous in the sense that their form of inclusion comes from creating as many options as possible where SO eliminates specific parts of their product (dairy, egg &amp; gluten free) so that everyone can partake.
+      </p>
 
-      <!-- Side-by-Side Image Pair Example (Delete if not needed) -->
-      <div class="image-pair">
-        <figure>
-          <img src="images/sprint1-before.png" alt="Initial sketch or early wireframe" />
-          <figcaption>Initial sketch</figcaption>
-        </figure>
-        <figure>
-          <img src="images/sprint1-after.png" alt="Refined prototype after feedback" />
-          <figcaption>Refined iteration</figcaption>
-        </figure>
+      <h2>Personas</h2>
+
+      <h3>Seemingly Overzealous</h3>
+      <div class="persona-card">
+        <p>
+          <strong>Persona:</strong> Meet Jimmy Smith. He is a 45-year-old white family man, with a wife and two young boys. He lives in Davidson, NC, works a steady mid-level corporate job, and values his quiet, routine-driven suburban life. He is a regular at Davidson Presbyterian Church and prides himself on being an involved, easygoing dad who loves spending quality weekend time with his kids and finding simple ways to make them smile.
+        </p>
+        <p>
+          <strong>Scenario:</strong> After service one Sunday, Jimmy was in the mood to get his kids a treat. They usually went to Ben &amp; Jerry’s beforehand, but he was getting tired of it and wanted to switch it up. He noticed Seemingly Overzealous was nearby and decided to give the place a chance. He instantly fell in love with the welcoming aesthetic, and the kids loved the shop just as much as he did, if not more. They got some ice cream and hung out at the shop for a few hours before heading home. Now, this one Sunday has become a tradition, and Jimmy’s kids can’t wait for church to end so that they can eat ice cream and play the little games at Seemingly Overzealous.
+        </p>
       </div>
 
-      <h2>Key Takeaways &amp; Reflection</h2>
+      <h3>Carolina Cones</h3>
+      <div class="persona-card">
+        <p>
+          <strong>Persona:</strong> Meet Laura Park, a 37-year-old single mom to her 5-year-old daughter, Jenna. She is patient, resilient, and deeply devoted to giving Jenna a happy childhood while juggling the busy demands of solo parenting. Sentimental and nostalgic by nature, Laura appreciates the simple local traditions she grew up with and loves sharing those same small-town moments with her daughter.
+        </p>
+        <p>
+          <strong>Scenario:</strong> It’s been a very tiring day for Laura and Jenna as they’ve been running errands all day, and Laura has been taking care of Jenna the best she can while completing all her tasks. Jenna has had enough, though, and she’s starting to get agitated and screaming that she wants to go home. Laura feels bad and decides to get Jenna some ice cream to reward her for sticking with her the entire day. Laura knows the perfect place to go: Carolina Cones. It’s been their go-to since Day 1, and the moment Jenna sees the play place as Laura pulls her car into the parking lot, she is immediately overjoyed. As they’re ordering their cones, Laura looks around at the retro vibe of the shop and her daughter’s joy, and it reminds her of her younger self when she and her friends would stop by Carolina Cones — same vibe, same aesthetic, same amazing ice cream. Laura and Jenna stay at Carolina Cones for a few hours, and what seemed to be a long, gruesome day has become a wholesome, sweet night.
+        </p>
+      </div>
+
+      <h2>Seemingly Overzealous Sketches</h2>
+
+      <h3>Homepage</h3>
       <p>
-        Summarize what worked, what you would change next time, and how this sprint shaped your
-        broader design manifesto.
+        Across all four homepage sketches for SO, our primary goal was to preserve the brand’s comforting identity while reorganizing the layout and artistic identity to make key information easier to find and understand. While each design approaches this differently, they all revolve around balancing visual personality with practical usability.
+      </p>
+      <p>
+        A central point of agreement across the sketches is prioritizing SO’s core values — specifically its “Ice Cream For All” slogan and its dairy-free, egg-free, and gluten-free offerings — right at the forefront of the user experience. In Jess’ sketch, located at the top left, this is achieved by placing a circular ice cream image at the heart of the page framed by both phrases, paired with a standard horizontal navigation bar stretching from left to right. Similarly, Daniela’s sketch (top right) elevates “Ice Cream For All” as the focal point over a background image, though it takes a more structured visual approach by replacing the original site’s distracting waves with straight lines, centering the logo, and trimming down the navigation bar. Melissa’s sketch (bottom left) also utilizes a prominent hero section to highlight the shop’s personality — featuring a bold headline, colorful ice cream scoop illustrations, and a direct call-to-action button to the menu — before transitioning into a dedicated section spotlighting its dairy-free and gluten-free options. Meanwhile, TBC’s sketch (bottom right) keeps the header and footer consistent across the site and maintains the original artwork and illustrations, but uses a central mission statement to divide the inviting, artistic top half of the page from the more practical information below.
+      </p>
+      <p>
+        Where the sketches diverge most is in how they organize the rest of the homepage to reduce clutter and guide the user’s attention. To eliminate what felt like unnecessary scrolling on the original two-by-two grid, Jess’ sketch consolidates SO’s four main offerings — “What’s Scoopin?,” “Take Me Home Tonight,” “Have Your Cake &amp; Eat It Too,” and “Catering” — into a single, scannable row at the bottom so users can see everything at a glance. In contrast, rather than displaying all four business categories in a single row, Daniela’s sketch introduces a dedicated section specifically for SO’s frequently changing seasonal flavors to entice customers to try new offerings. TBC’s sketch takes a completely different route by addressing a perceived gap in the original site’s emphasis on localness and community proximity. Instead of focusing purely on product categories, it incorporates family-welcoming shop imagery, an interactive “EXPERIENCE YOURSELF” slideshow or video section, and essential geographic and temporal details — including store hours, the address, and a small map of Davidson — in the lower half of the page. Together, these four concepts explore different ways to streamline navigation, showcase dietary inclusivity and seasonal products, and ground the website in the welcoming local atmosphere of the Davidson shop.
+      </p>
+
+      <h3>Menu/Flavors</h3>
+      <p>
+        For the menu/flavors page, our main objective was to make the shop’s offerings less word-heavy, better organized, and much easier for customers to scan. While every sketch seeks to clarify what SO sells, they take distinct approaches to categorizing products, displaying individual flavors, and guiding users toward a purchase.
+      </p>
+      <p>
+        A primary difference among the designs is whether the page focuses exclusively on ice cream scoops or merges SO’s broader product catalog onto one screen. Jess’ sketch, located at the top left, centers strictly on scoops, blending the clarity of SO’s older spreadsheet-style layout with its newer design by organizing flavors into three distinct tiers — “Regular Scoops,” “Rotating Scoops,” and “Seasonal &amp; Special Scoops” — each introduced by a single-sentence hook explaining its availability. In contrast, Daniela and TBC’s sketches (top and bottom right, respectively) consolidate multiple product lines onto the menu page. Daniela’s sketch combines the original site’s separate products and flavors pages to showcase ice cream, sammies, and cakes together, while still keeping the primary focus on in-store cups and cones — and even debating whether to place the dairy-, egg-, and gluten-free waffle cone section ahead of the flavors themselves. Similarly, TBC’s sketch prioritizes efficiency by dividing the middle of the page into SO’s four core product categories, complete with listed prices and direct order buttons at the end of each.
+      </p>
+      <p>
+        The sketches also vary in how they present individual flavor details and customer engagement. To replace overly wordy descriptions with quick visual scannability, Jess’ sketch uses a clean three-part layout for each flavor: the quirky name on top, a photo of the ice cream in the middle, and the actual flavor written in cursive at the bottom purely for aesthetic appeal. Melissa’s sketch (bottom left) also utilizes visual flavor cards featuring illustrations, names, and brief descriptions, though it adds functional dietary filters to help users quickly narrow down options that fit their needs. Meanwhile, TBC’s sketch builds in a different kind of engagement by featuring a dedicated section for the month’s most popular flavors and prompting customers to “like” their favorites after ordering either online or in person. Finally, while most of the designs jump straight into product organization beneath a consistent header and footer, TBC’s sketch opens with a warm, heartfelt message at the top of the page to reiterate SO’s commitment to community, localness, family, and a shared love for people and ice cream.
+      </p>
+
+      <h3>About Us</h3>
+      <p>
+        Looking at the About Us sketches for SO, the shared goal was to shift the focus away from products and instead introduce customers to the founders, story, and core values behind the brand. Because SO originally lacked a single, unified About Us page — instead splitting “Our Story” and “FAQs” under an “About” dropdown — our designs explored different ways to consolidate that narrative and build a stronger personal connection with visitors.
+      </p>
+      <p>
+        Every sketch anchors the page with the personal story of SO’s founders, Garrett and Jess, though they vary in how much context they surround it with. Keeping things minimal, Daniela’s sketch (top right) pairs a short saying (“Our Ice Cream Story”) directly alongside a photo of the owners with their story placed immediately underneath. Jess and Melissa’s sketches (top and bottom left, respectively) take a similarly personal approach to highlighting the shop’s upbringing and commitment to inclusive ice cream. Specifically, Jess’ (the student) sketch retains the original website’s photo of Garrett and Jess on the left and their letter to customers on the right, rebranding the section under the playful title “Our Ice Cream Adventure.” TBC’s sketch expands this storytelling scope even further by combining Garrett and Jess’ photo and personal story with the backstory behind the shop’s unique name, alongside a broader look at SO’s history and core values.
+      </p>
+      <p>
+        Beyond the founders’ story, the sketches diverge in what additional information they bring onto the page to maximize its usefulness. Recognizing that SO’s FAQ section only featured four questions and did not warrant its own separate page, Jess merges those questions directly beneath the founders’ letter under a section called “The More You Know,” using interactive expandable prompts so users can click a question to reveal its answer. Rather than incorporating FAQs, TBC turns the lower half of the page toward community, recruitment, and practical inquiries. It introduces a team photo to put faces to names, outlines company values and hiring requirements with dedicated hiring buttons, and places contact and address details at the bottom beneath a consistent header and footer so curious visitors can easily reach out with questions.
+      </p>
+
+      <h2>Carolina Cones Sketches</h2>
+
+      <h3>Homepage</h3>
+      <p>
+        Across all four homepage sketches for CC, our primary goal was to bridge the gap between the shop’s vibrant, nostalgic in-person atmosphere and its overly minimalist existing website. While the current site relies on a bare-bones layout that undercommunicates essential visitor details and family-friendly appeal, our designs explore different ways to modernize navigation, spotlight unique on-site attractions, and convey warmth and local tradition.
+      </p>
+      <p>
+        A key area of overlap across the sketches is enhancing visual personality while surfacing critical operational details that are currently easy to miss. Daniela’s sketch (top right) retains the original header’s colorful polka dots and logo, pairing them with a streamlined layout featuring a hamburger menu, a search bar, and an animated train moving across the page. She also introduces a prominent seasonal closure banner at the top of the page to inform visitors when Carolina Cones closes for the winter — an essential update that is currently only discoverable via Apple Maps or Facebook. Jess’ sketch (top left) takes a more customized approach to branding and copy, redesigning the header typography with ice cream cones, sprinkles, and a cherry on the “i,” replacing the standard 45-year milestone text with a warmer community-focused message (“Putting smiles on countless families, kids, &amp; everything in between for 45 years and counting”), and condensing the navigation links to “Menu/Flavors,” “About Us,” and “CC Garden Center”. Meanwhile, TBC’s sketch (bottom right) establishes a sense of local authenticity and freshness right at the top through a large ice cream cone surrounded by natural ingredients like lemon, raspberry, and chocolate, followed by a dedicated ingredient showcase and a Google Maps-linked “Find Us” section with daily hours.
+      </p>
+      <p>
+        Beyond basic navigation and hours, the sketches diverge in which on-site features they emphasize to draw families in. Recognizing that Carolina Cones’ play areas are a major draw for parents and children alike, Jess centers on a banner montage of kids enjoying ice cream and playing with the shop’s amenities beneath the headline “Long Day? We’ll take care of the rest,” followed by a three-column background-image showcase of its 45 flavors, antiquarian aesthetic, and play amenities. Similarly, Melissa’s sketch (bottom left) incorporates dedicated sections for family-friendly attractions alongside its menu, flavor, and garden highlights. Both Jess &amp; Daniela elevate Carolina Cones’ backyard garden center in their sketches — a popular feature among customers on social media — with Jess placing a dedicated garden slideshow and prompt at the bottom of the page, also including it in a newly created footer. Taking a slightly different angle on customer connection, TBC’s sketch (bottom right) uses a three-category “Why People Come Back” section (featuring brand values and top flavors) alongside a friendly photo of a customer posing in front of the storefront to reinforce the shop’s welcoming, neighborhood feel.
+      </p>
+
+      <h3>Menu/Flavors</h3>
+      <p>
+        In our menu and flavors sketches for CC, the overarching goal was to overhaul the shop’s overly dense, endless-scrolling original pages into a cleaner, more visually engaging browsing experience. While every sketch aims to simplify how customers explore CC’s offerings, they diverge on whether to combine menus and flavors onto a single screen, how visually minimal the layout should be, and how aggressively to guide users toward ordering.
+      </p>
+      <p>
+        A primary point of contrast across the designs is whether flavors and broader menu items belong together or on separate pages. To eliminate long scrolling, Jess’ sketch (top left) merges the menu and flavors onto one interactive screen: beneath the main header, a secondary mini-header lets users toggle between CC’s menu categories (defaulting to “Flavors”), updating the page with a short headline blurb (such as “45 delectable scoops of goodness. You can’t beat that.”) and a paginated gallery grid where each cell pairs a centered image with the flavor name underneath. In direct contrast, Daniela’s sketch (top right) keeps flavors on a separate page altogether, opting instead for a minimalist, aesthetic menu layout inspired by Summit Creamery — featuring circular image frames with item names displayed underneath or on hover — while retaining the consistent header and site-wide winter closure banner. Melissa’s sketch (bottom left) also emphasizes visual browsing by grouping products into clear categories like ice cream, sundaes, milkshakes, and floats using illustrated product cards.
+      </p>
+      <p>
+        Whereas Daniela leans into minimalism, TBC’s sketch (bottom right) prioritizes comprehensive detail and immediate ordering convenience on a single page. At the top of the fourth design, jump buttons direct users straight to specific service sections, while persistent “ORDER” buttons repeat every two sections so a call-to-action remains visible regardless of scroll depth. Unlike the more visual-first gallery approaches of the first three concepts, TBC includes explicit pricing on every item, details cup sizes from kids to extra-large alongside take-home options, and alternates between text-based lists and photo-driven sections. It also introduces a carousel for ice cream cones, a dedicated showcase of recommended daily flavors for the week, and four additional categories culminating in family- and pet-friendly treats like “doggy ice cream” and drinks beneath the site’s consistent header and footer.
+      </p>
+
+      <h3>About Us</h3>
+      <p>
+        Our central challenge in the About Us page was building a meaningful brand narrative from the ground up, as the shop’s existing website only displayed an “Under Construction” placeholder on this page. While each sketch seeks to replace that blank slate with a strong sense of history, warmth, and community identity, they vary significantly in how they tell CC’s story — ranging from historical research and visual storytelling to staff spotlights.
+      </p>
+      <p>
+        The first three sketches focus primarily on establishing Carolina Cones’ heritage, nostalgic charm, and physical environment. Drawing directly from a 2017 feature in Lake Norman’s Currents magazine, Jess’ sketch (top left) constructs a detailed, multi-part narrative beneath the header. It opens with a split section pairing “A Scoop of Nostalgia” — featuring a direct quote on CC’s community impact — alongside a “Fun Fact!” highlighting past visits from NASCAR legend Dale Earnhardt and his children. Below that, a “Commitment to YOU” section features a quote from owner Gary Winge and breaks CC’s identity down into three pillars: “Quantity &amp; Quality,” “A Little Time Capsule,” and “Your Wish, Our Command”. In contrast, Daniela and Melissa take a simpler, more visual-first approach to storytelling. Inspired by Seemingly Overzealous and Summit Creamery, Daniela’s sketch (top right) keeps the consistent header and seasonal closure banner while centering on a framed photo of the shop or owners above a concise narrative explaining CC’s background. Similarly, Melissa’s sketch (bottom left) leans into a retro aesthetic, anchoring the page with a large storefront image paired with sections dedicated to CC’s atmosphere, family-friendly attractions, and the experience of making memories together.
+      </p>
+      <p>
+        Where the sketches diverge most sharply is in how they spotlight the people behind the counter and invite visitors to get involved. While Jess touches on CC’s role as a local employer at the bottom of the page — noting in a “Working with the Youth” section that Gary has hired over 600 teens, paired with links to visit the shop or apply for a job — TBC makes the staff the centerpiece of the entire page. Rather than focusing on historical milestones or storefront imagery, TBC’s design (bottom right) organizes the page by personnel tiers, introducing the leadership team (manager and assistant managers), the production crew (including the original ice cream maker and kitchen staff), and the front-desk service team. Each staff profile includes a photo, name, short personal story, and favorite ice cream flavor, culminating in an enthusiastic recruitment call-to-action (“TOGETHER WE MAKE ICE A JOY SCREEM AND PEOPLE HAPPY !!!”) framed between the site’s consistent header and footer.
+      </p>
+
+      <h2>Accessibility in Sketches</h2>
+      <p>
+        Throughout our Seemingly Overzealous sketches, we demonstrated an awareness of accessibility by focusing on visual clarity, readability, and predictable navigation. Recognizing that the original website’s waves and overly wordy menu descriptions could be distracting or difficult for customers to read, we replaced them with straight edges, clearer layouts, concise one-sentence hooks, and visual flavor cards to make information easier to process. We also prioritized consistent page structure by keeping the header and footer uniform across the site, trimming down cluttered navigation bars, and consolidating content — such as merging FAQs into an expandable section on the About Us page and grouping product categories — to reduce unnecessary scrolling and cognitive overload. Additionally, we incorporated dietary filters and prominently highlighted SO’s dairy-, egg-, and gluten-free offerings so customers with specific dietary needs can easily identify safe options.
+      </p>
+      <p>
+        In our Carolina Cones sketches, our approach to accessibility centered on simplifying overwhelming layouts, maintaining site-wide consistency, and ensuring critical operational information is immediately visible. To eliminate the disorienting experience of scrolling through overly dense, lengthy menu pages, we streamlined navigation links, added jump buttons to specific sections, and organized offerings into clearer categories with visual product cards. We also maintained a consistent header and footer across pages and placed a prominent winter closure banner at the top of the site so visitors can easily access essential status updates and store hours without having to search external platforms.
+      </p>
+
+      <h2>User Feedback</h2>
+
+      <h3>Person 1</h3>
+      <p>
+        When reviewing the Seemingly Overzealous sketches, Person 1 responded positively overall, taking a particular liking to Melissa’s and Jess’ concepts. They were curious about TBC’s placement of the square map on his homepage sketch and the reasoning for it. For the menu page, Person 1 favored Melissa’s sketch the most while also finding Daniela’s and Jess’ designs solid and TBC’s acceptable. On the About Us page, Melissa’s sketch once again stood out as Person 1’s favorite, whereas Jess, TBC, and Daniela’s versions received more lukewarm reactions.
+      </p>
+      <p>
+        For Carolina Cones, Person 1 consistently selected Melissa’s sketches as their favorite across both the homepage and menu designs, and also praised her About Us concept alongside Daniela’s sketch. In contrast, they offered specific critiques for the remaining concepts: on the homepage, they questioned the off-center alignment and navigation bar in Jess’ sketch, felt TBC’s layout had too much going on, and noted that Daniela’s sketch should showcase the shop’s offerings before prompting users to visit. On the menu page, Person 1 suggested changing the “flavor” label to “ice cream” in Jess’ design, felt Daniela’s version was too basic and needed a message, and found TBC’s layout overly cluttered, confusing, and poorly positioned. Finally, on the About Us page, Person 1 disliked both Jess’ and TBC’s sketches because they felt they contained far too much text.
+      </p>
+
+      <h3>Person 2</h3>
+      <p>
+        When evaluating the Seemingly Overzealous sketches, Person 2 favored clean, practical designs while offering specific suggestions to balance visual detail and content density. On the homepage, they loved the small text framing the central image in Jess’ sketch, appreciated TBC’s display of elements, and found Melissa’s design simple and practical and Daniela’s recognizable yet needing a bit more content. For the menu page, Person 2 praised Melissa’s layout — even suggesting combining it with Jess’ well-laid-out design, for which they recommended adding links to the images — while noting that both TBC’s and Daniela’s versions were simple. On the About Us page, Melissa’s sketch stood out for its strong header, text placement, and lovely color scheme, whereas Daniela’s was noted as simple and both Jess and TBC were advised to reduce their content.
+      </p>
+      <p>
+        Across the Carolina Cones sketches, Person 2 consistently gravitated toward simplicity and visual clarity while flagging layouts that felt overly crowded or text-heavy. On the homepage, they appreciated Daniela’s simple, easy-to-follow layout, liked Jess’ overall structure (though suggesting he add more pictures), and loved TBC’s header and ice cream illustration despite finding the page too crowded. On the menu page, Person 2 found TBC’s design too crowded and was confused by Daniela’s layout, while praising Jess’ use of pictures despite a crowded menu and loving Melissa’s header and simplicity even though the categories felt confusing. Finally, on the About Us page, Person 2 described Melissa’s sketch as perfect, suggested adding pictures to Daniela’s version, and recommended simplifying TBC’s page and trimming down the stories in Jess’ design.
+      </p>
+
+      <h3>Person 3</h3>
+      <p>
+        When reviewing the Seemingly Overzealous sketches, Person 3 favored Jess’ designs across the pages for their clarity, scannability, and practical layout. On the homepage, they liked Jess’ concept best because it featured easy-to-click buttons and visual flavor imagery that reduced the need for heavy reading, whereas they noted that Daniela’s version contained a lot of information without a direct menu link and TBC’s needed a stronger connection to the menu on the main page. For the menu page, Person 3 narrowed their favorites down to Daniela’s and TBC’s designs — ultimately selecting Daniela’s for its straightforward, clickable organization — while noting that Melissa’s dietary filter tags felt redundant since the shop is already entirely dairy- and gluten-free. On the About Us page, Jess’ sketch was favored due to its pairing the founders’ story with a helpful FAQ section at the bottom, which Person 3 highlighted as especially valuable for an allergy-friendly shop.
+      </p>
+      <p>
+        For Carolina Cones, Person 3’s top picks varied across each page depending on how well the layouts balanced essential information with visual simplicity. On the homepage, she selected Daniela’s sketch as her favorite because it placed the address and hours right at the top — though she also loved Melissa’s “Happiness comes in scoops” catchphrase and amenity highlights, praised Jess’ innovative ice cream scoop typography and kids’ montage (while suggesting less header text), and appreciated TBC’s train graphic and 45-year milestone despite feeling the page had too much going on. For the menu page, Person 3 chose Melissa’s cohesive, easy-to-scan layout as her favorite, noting that Daniela’s header felt a bit busy with the winter closure banner, Jess’ design had great visuals, and TBC’s page felt overstimulating due to redundant categories and an excessive number of “order” buttons. Finally, on the About Us page, Person 3 preferred TBC’s sketch over the simpler layouts from Daniela and Melissa — and the text-heavy historical approach from Jess — because she loved how it spotlighted the staff, their roles, and their favorite ice cream flavors.
+      </p>
+
+      <h3>Person 4</h3>
+      <p>
+        Person 4 favored combining elements from multiple designs to create an ideal layout for SO. On the homepage, they liked pairing Daniela’s header and bottom informational section with Jess’ rotating first section and TBC’s second section (suggesting that TBC’s text be rephrased to better match the menu). For the menu page, Person 4 preferred Melissa’s overall design, recommending the addition of scoop size options, clearer categories, a slideshow feature, and hover-over details. Finally, on the About Us page, Person 4 selected Daniela’s sketch as the strongest option.
+      </p>
+      <p>
+        For Carolina Cones, Person 4 similarly took a mix-and-match approach on the homepage while leaning toward individual favorites for the remaining pages. On the homepage, they liked combining Daniela’s header with Melissa’s “Happiness comes in scoops” concept and Jess’ scoop elements, along with a flavor introduction paired with a call-to-action button and the stick-figure illustration in the footer. On the menu page, Person 4 favored Jess’ layout and suggested adding a hover-over feature so users can view additional information about each item. Lastly, on the About Us page, they preferred Melissa’s design overall, though they recommended updating it with different colors and fonts.
+      </p>
+
+      <!-- Continue with the rest of Design Sprint #4 here -->
+      <h2>Moodboards</h2>
+
+      <h3>Seemingly Overzealous</h3>
+      <p>
+        Seemingly Overzealous is an ice cream shop with one promise: ice cream for all — every scoop is dairy-free, egg-free, and gluten-free. The brand is warm, minimal, and inclusive — it should feel like a cozy neighborhood scoop shop, not a health-food store. The whole idea behind this Mood Board is quiet confidence: soft colors, lots of breathing room, and a promise you never have to ask about.
+      </p>
+      <p>
+        <strong>Frame 1 — Color Story:</strong> For our color story, we built the palette on a warm cream base paired with a soft brown “ink” for text to keep the reading experience gentle rather than relying on harsh black. We restricted our primary accents to just two muted tones — an earthy clay for buttons and labels, and a dusty sage for signature brand moments — while saving honey for tiny pops of color and a soft “deep” tone for panels. Altogether, combining warm neutrals with two muted accents creates a calm, intentionally low-contrast aesthetic.
+      </p>
+      <p>
+        <strong>Frames 2 &amp; 3 — Typography &amp; Visual Language:</strong> Our typography balances warmth and legibility by pairing Fraunces, a rounded serif with personality for headlines, with clean Work Sans for body copy and touches of Caveat handwriting for a human feel. Visually, we leaned into soft, understated details rather than loud graphics, using a quiet marquee instead of a neon banner, outlined dietary badges, hand-drawn line illustrations, and a single calm circle to anchor the hero section.
+      </p>
+      <p>
+        <strong>Frame 4 — References (What We Learned):</strong> To ground our direction, we studied real-world inclusive brands including Beckon, Yorica!, SWIRL, and Happy Endings. The clear throughline across the strongest examples is that they lead with flavor, taste, and personality rather than making the “free-from” label their main identity — a core lesson we used to shape our entire redesign.
+      </p>
+      <p>
+        <strong>Frames 5 &amp; 6 — Imagery &amp; Principles:</strong> For imagery, we focused on authentic photography featuring real product shots against warm backgrounds, close-ups of scoops, and candid glimpses of the shop and team. These visuals are guided by four core principles: leading with flavor first, keeping the dietary promise visible as a light, persistent badge, giving each individual flavor its own distinct color, and maintaining a simple, uncluttered layout.
+      </p>
+      <p>
+        <strong>Frame 7 — Accessibility (Our Strongest Story):</strong> Because a warm, muted palette naturally risks running low in contrast, we tested every color pairing in the WebAIM contrast checker to ensure visual accessibility. When three combinations initially failed — clay used as text, cream text on the clay button, and our muted brown — we deepened those two tones until every pairing cleared WCAG AA standards. Ultimately, our testing established a clear rule for our prototype: ink does the heavy lifting for text, while sage and honey serve as fill colors with ink layered on top.
+      </p>
+
+      <h3>Carolina Cones</h3>
+      <p>
+        Carolina Cones has been a neighborhood institution for 45 years, but that impact isn’t reflected in its website. This Mood Board keeps what people love—the nostalgia and the family feel—while giving the basics real structure. Below is a brief analysis of the frames.
+      </p>
+      <p>
+        <strong>Frame 1 — Color Story:</strong> Our palette is a warm cream base, cherry red for signage and joy, a steel blue for contrast, plus gold, mint, and cocoa. These weren’t selected at random but rather inspired by old parlors. Classic parlors anchor on cream plus one bold hue with warm accents, so the look feels nostalgic without getting chaotic. In regards to our selection of the color blue, it’s there for contrast as it adds a cooler note.
+      </p>
+      <p>
+        <strong>Frame 2 — Typography:</strong> Three fonts, three jobs: a retro script for the logo, a fat display for section headers, and a rounded sans for body text. The small menu mock shows them working together. The rule is to keep it to about three sizes per screen so it stays clean.
+      </p>
+      <p>
+        <strong>Frames 3 &amp; 4 — Visual Language and References:</strong> These are the retro codes we reused: checkerboard floors, polka dots from their current logo, candy stripes, and a 45-year badge. The cards below are real brands we studied. Parlor’s in Dallas uses navy and cream with kraft paper and badges. Fat Cat Creamery uses a 1950s palette with playful icons and photos tinted in the brand colors. Van Leeuwen, by Pentagram, strips the visual noise so the logo and palette do the work.
+      </p>
+      <p>
+        <strong>Frames 5 &amp; 6 — Imagery &amp; Principles:</strong> Real photos drop into these slots: the storefront, the train, the garden, and a classic scoop. The four principles described on the board are our rules going forward. The most important one is to make the hours and the closed-for-winter notice impossible to miss, since that’s the biggest thing missing from the current site.
+      </p>
+      <p>
+        <strong>Frame 7 — Accessibility:</strong> We made sure to once again come back to the topic of accessibility while preparing to design our Figma prototypes. We tested our chosen brand color palette against WCAG AA color-contrast guidelines — which require a 4.5:1 ratio for normal text and 3:1 for large text and UI elements — across key interface components like body text (cocoa on cream at 10.5:1), small labels (cherry on cream at 4.39:1, which passes only at large sizes), buttons (white on steel blue at 5.44:1), and tags (cocoa on gold at 6.30:1). By organizing these results into approved “Safe Pairings,” combinations to “Avoid” (such as gold text on cream and cherry on gold), and a sticky note of talking points, we established clear design rules for our prototype: cocoa will carry the heavy lifting for primary text, cherry will be reserved strictly for large headers and accents, and gold and mint will function exclusively as fill colors rather than text colors.
+      </p>
+      <p>
+        Overall, this Mood Board directs the design to be warm, nostalgic, and family-first—something that the original website lacked.
+      </p>
+
+      <h2>Figma Prototypes &amp; Demo Video</h2>
+      <p>
+        Explore our interactive Figma prototypes for <a href="https://www.figma.com/proto/padkQZB0TvdmPQLXLhwJKY/SO-CC-Figma-Prototypes?node-id=542-4&t=MiBlfBPW07hxHXdh-1" target="_blank" rel="noopener noreferrer">Seemingly Overzealous</a> and <a href="https://www.figma.com/proto/padkQZB0TvdmPQLXLhwJKY/SO-CC-Figma-Prototypes?node-id=380-186&t=MiBlfBPW07hxHXdh-1" target="_blank" rel="noopener noreferrer">Carolina Cones</a>, or watch our full walkthrough in the <a href="https://drive.google.com/file/d/1as6TQXSmUKYME8Stvmbl7UykhogYjlIQ/view?usp=sharing" target="_blank" rel="noopener noreferrer">Demo Video</a>.
+      </p>
+
+      <h3>Seemingly Overzealous Prototype</h3>
+      <p>
+        After completing sketches, mood boards, and user testing, it was time to get into Figma. Our Figma prototype, linked <a href="https://www.figma.com/proto/padkQZB0TvdmPQLXLhwJKY/SO-CC-Figma-Prototypes?node-id=542-4&t=MiBlfBPW07hxHXdh-1" target="_blank" rel="noopener noreferrer">here</a>, highlights the Homepage, Menu, and About Us pages created for SO. We followed suit with what was stated in the mood board and went for a minimalist and cozy design. At this specific stage, we held true to the font style of SO’s ice cream flavors (refer to Presentation Feedback &amp; Edits for updates) where there is a combination of upper and lowercase letters. Of course, we made sure to vocalize the “ice cream for all” and “always dairy, egg, gluten-free” themes with a big circle on the homepage stating it and a moving banner across all pages stating these two messages.
+      </p>
+
+      <h3>Carolina Cones Prototype</h3>
+      <p>
+        Our Figma prototype, linked <a href="https://www.figma.com/proto/padkQZB0TvdmPQLXLhwJKY/SO-CC-Figma-Prototypes?node-id=380-186&t=MiBlfBPW07hxHXdh-1" target="_blank" rel="noopener noreferrer">here</a>, highlights the Homepage, Menu, and About Us pages created for CC. The most standout piece in this layout is the number of frames utilized for this prototype to account for CC’s vast menu. Once again, all design choices at this stage were aligned with our Mood Board. Taking into account the importance of CC’s train amenity, we included a moving train animation in our prototype—a feature we are certainly most proud of.
+      </p>
+
+      <h3>Demo Video</h3>
+      <p>
+        Our demo video can be found <a href="https://drive.google.com/file/d/1as6TQXSmUKYME8Stvmbl7UykhogYjlIQ/view?usp=sharing" target="_blank" rel="noopener noreferrer">here</a>.
+      </p>
+
+      <h2>Evaluation Plan</h2>
+      <p>
+        After completing our prototypes, we wanted people to check them out to see their immediate thoughts and critiques. We not only wanted to know if our prototypes were decently usable, but also we wanted to know what feelings and emotions are brought out when looking at these prototypes. Therefore, we decided to conduct a mixture of quantitative (specific task completion on each prototype) and qualitative (reflective questions on their experience with the two prototypes) questions. We reached out to four different people—named Persons A–D for anonymity—and had them evaluate our prototypes. We felt like four was the right amount of participants considering our time constraints and the importance of obtaining a solid set of feedback to review. Two people (Persons A &amp; B) looked at the CC prototype first and then SO’s, and the other two (Persons C &amp; D) looked at SO first then CC. This counterbalanced design prevented order bias and allowed participants to naturally compare the two designs at the end. Our evaluation plan went as follows:
+      </p>
+
+      <h3>Carolina Cones Tasks</h3>
+      <ol style="font-family: Georgia, 'Times New Roman', serif; font-size: 1.01rem; line-height: 1.7; margin: 0 0 1.4rem 1.4rem;">
+        <li style="margin-bottom: 0.5rem;">Imagine you are planning to visit today to get a Milkshake. Show me how you would check if they are open right now and find where Milkshakes are located on the menu.</li>
+        <li style="margin-bottom: 0.5rem;">You’ve never been to Carolina Cones before and want to know how long they’ve been in business and read about their upbringing. Show me where you’d go to find this information.</li>
+      </ol>
+
+      <h3>Seemingly Overzealous Tasks</h3>
+      <ol style="font-family: Georgia, 'Times New Roman', serif; font-size: 1.01rem; line-height: 1.7; margin: 0 0 1.4rem 1.4rem;">
+        <li style="margin-bottom: 0.5rem;">Suppose you have a severe dairy and gluten allergy and want to see their seasonal flavors. Find that section and check if their ice cream is safe for you to eat.</li>
+        <li style="margin-bottom: 0.5rem;">Find out who founded the shop and read a bit about their background.</li>
+      </ol>
+
+      <h3>Qualitative Questions</h3>
+      <ol style="font-family: Georgia, 'Times New Roman', serif; font-size: 1.01rem; line-height: 1.7; margin: 0 0 1.4rem 1.4rem;">
+        <li style="margin-bottom: 0.5rem;">Looking at this homepage for the first time, pick the three words from the list below that best describe your initial impression of this shop — and tell me briefly why you chose them.</li>
+        <li style="margin-bottom: 0.5rem;">Now that you’ve explored both sites, what was your favorite feature across either prototype, and what was the most confusing or frustrating part?</li>
+      </ol>
+
+      <h3>WCAG Accessibility</h3>
+      <ol style="font-family: Georgia, 'Times New Roman', serif; font-size: 1.01rem; line-height: 1.7; margin: 0 0 1.4rem 1.4rem;">
+        <li style="margin-bottom: 0.5rem;">Were there any areas where the text — especially text over colored banners, curved paths, or icons — felt strained or difficult to read at a glance?</li>
+      </ol>
+
+      <h2>Evaluation Results</h2>
+
+      <h3>Person A</h3>
+      <p>Person A went through the evaluation plan for SO first and then CC.</p>
+      <p>
+        <strong>SO Quantitative:</strong> Person A was told the directions and tasks for the quantitative section. From the start, Person A knew exactly what to do and spent no time searching for buttons or ways to navigate the page. They were easily able to find the menu page and the about page. Because it was so easy to navigate, Person A did not see everything within the SO page. For example, when given the task to find the seasonal flavors, they immediately went to the menu to find them.
+      </p>
+      <p>
+        <strong>SO Qualitative (Three Words: Approachable, Playful, Classic):</strong> Person A thought the SO page was approachable because of the gluten-free, egg-free, and dairy-free theme. It was one of the first things they noticed and interpreted it as the company being approachable—an ice cream shop that everyone can enjoy despite any dietary restrictions they might have. He thought the aesthetics and colors gave off a playful vibe that fit the products and ice cream. The last word he chose was classic, noting that the design language resembled older websites in a clean, intentional way rather than feeling outdated. They thought accessibility was great—even stating that the text font was larger than usual on other websites—and enjoyed seeing everything they wanted without having to scroll.
+      </p>
+      <p>
+        <strong>CC Quantitative:</strong> Person A caught the trick in the task, noticing right away that they would not be able to order a milkshake because Carolina Cones is currently closed for the winter season. However, they were still able to easily locate the milkshakes on the menu page. They noted that they were immediately able to see how old Carolina Cones was in the logo and easily located the About Us page, completing all tasks across both sites without excessive scrolling or searching.
+      </p>
+      <p>
+        <strong>CC Qualitative (Three Words: Playful, Vibrant, Approachable):</strong> Person A said the website gave playful and vibrant vibes based on the color scheme and design details such as the moving train. They enjoyed looking at the website, found it approachable because things were easy to locate, and felt the colors, font size, and contrast were accessible without bombarding visitors with information.
+      </p>
+      <p>
+        <strong>Confusing:</strong> Person A thought there were too many buttons on the menu page of CC, feeling they had to click several buttons to reach the milkshake section, and suggested reducing buttons or condensing them with dropdown menus.
+      </p>
+
+      <h3>Person B</h3>
+      <p>Person B went through the evaluation plan for SO first and then CC.</p>
+      <p>
+        <strong>SO Quantitative:</strong> Person B spent around two and a half minutes navigating through the SO webpage to complete the tasks, averaging three clicks between pages and spending more time on the menu than both the Home and About pages combined.
+      </p>
+      <p>
+        <strong>SO Qualitative (Three Words: Approachable, Vibrant, Playful):</strong> Person B found the SO webpage approachable because it was simple and easy to navigate, vibrant in its color scheme, and playful in how the messaging paired with color. They loved that the menu clearly states all items are dairy- and gluten-free, found the rotating flavors helpful for decision-making (though noting some side arrows were non-functional while others worked), and appreciated seeing the photo of the founders on the About page.
+      </p>
+      <p>
+        <strong>SO WCAG Accessibility:</strong> Person B struggled while swiping horizontally to view the full display of the webpage, found parts of the prototype slightly glitchy, and felt the scrolling banner moved too fast to read comfortably—suggesting a slower pace to improve readability.
+      </p>
+      <p>
+        <strong>CC Quantitative:</strong> Person B moved more slowly on the CC webpage, spending about five minutes—mostly on the menu page trying to locate milkshakes—and making noticeably more clicks compared to SO.
+      </p>
+      <p>
+        <strong>CC Qualitative (Three Words: Family-Friendly, Cozy, Classic):</strong> Person B found the CC website family-friendly because of its branding, cozy due to its warm colors, moving train, and icons, and well-aligned with what an ice cream shop website should look like. On the menu page, they appreciated the flavor photos and the wide variety of options compared to SO. Notably, they noticed the “Closed for Winter” message at the bottom near the hours rather than at the top—realizing they missed the top banner and could have tried to order before scrolling down—and also praised the customer reviews on the About page.
+      </p>
+      <p>
+        <strong>CC WCAG Accessibility:</strong> Although Person B liked being redirected to flavors when choosing an ice cream category, they suggested placing all flavors on the same page, making the top “Closed in Winter” banner more prominent, and standardizing image dimensions across the flavor gallery.
+      </p>
+
+      <h3>Person C</h3>
+      <p>Person C went through the evaluation plan for CC first and then SO.</p>
+      <p>
+        <strong>CC Quantitative:</strong> Person C completed the milkshake task quickly via the Menu page’s category tabs (Flavours, Sundaes, Boats, Soda Floats, Milkshakes, Xtreme Boats, Mi Bitz), reaching milkshakes in one click—though the page redirected back to the flavors section rather than listing standalone shakes. Checking whether the shop was open took more effort: Person C nearly skipped the thin red “Closed for the winter season” banner at the very top and only confirmed the status in the footer, where “Open daily 12–10pm” sitting beside “Closed for winter” briefly caused confusion. On the About page, Person C found the business age instantly (45 years, since 1981) but noted the owners’ personal upbringing wasn’t included and flagged an address mismatch between the storefront (“123 Main St · Davidson”) and the footer (Cornelius).
+      </p>
+      <p>
+        <strong>CC Qualitative (Three Words: Nostalgic, Family-Friendly, Playful):</strong> Person C found the CC page nostalgic due to the script logo, warm cream and red colors, the “45 years” star, and the retro diner aesthetic with the train and checkerboard trim; family-friendly because the homepage highlights the train, playground, and garden center; and playful thanks to the confetti dots, bright colors, and cartoon cone character. They liked having photos for all 46 flavors across five pages, while noting the open/closed contradiction and missing founders’ story as their main frustrations.
+      </p>
+      <p>
+        <strong>CC WCAG Accessibility:</strong> The red “Closed for the winter season” banner was the hardest element to read quickly due to small, thin white all-caps text that was easy to skim past. The warped “45 YEARS” text on the logo star and some small pricing captions (“Single · Double · Waffle cone”) also required a closer look, whereas the dark brown body text on cream read very comfortably.
+      </p>
+      <p>
+        <strong>SO Quantitative:</strong> Person C navigated the SO prototype effortlessly, reaching the Menu and About pages in a single click each. For seasonal flavors, they clicked the “Seasonal &amp; special scoops” tab directly without needing the carousel arrows, found the founders in one click on “About,” and relied on the site’s blanket “dairy, egg &amp; gluten free” statement for the allergy task since per-flavor ingredient breakdowns were not listed.
+      </p>
+      <p>
+        <strong>SO Qualitative (Three Words: Modern, Inclusive, Fresh):</strong> Person C found the SO page modern because of its large serif headlines, muted sage and cream palette, and generous whitespace; inclusive because “ice cream for all” and “always dairy, egg &amp; gluten free” appear across the hero, ticker, badges, and copy; and fresh thanks to the stick-figure line art and playful flavor names (“I NEED SOMEONE TO FEED,” “LOAFERS &amp; KHAKIS”). They loved meeting Garrett and Jess with a real photo and story on the About page, while noting that someone with a severe allergy might still want per-flavor ingredient or cross-contamination notes for bakery-inspired flavors like gingerbread or banana bread.
+      </p>
+      <p>
+        <strong>SO WCAG Accessibility:</strong> Person C noted that the scrolling ticker text (“ICE CREAM FOR ALL · ALWAYS DAIRY, EGG &amp; GLUTEN FREE”) ran small with relatively low contrast in green on tan, the faint outline of the left carousel arrow was easy to miss at the screen edge, and the lightest sage green text and line art on cream had the lowest contrast—whereas the large serif headings and About page body copy were very comfortable to read.
+      </p>
+
+      <h3>Person D</h3>
+      <p>Person D went through the evaluation plan for CC first and then SO.</p>
+      <p>
+        <strong>CC Quantitative:</strong> Person D completed both Carolina Cones tasks smoothly—immediately spotting the “Closed for the winter season” banner on the homepage, clicking into the Menu’s “Milkshakes” tab (which explained that any ice cream flavor can be made into a milkshake and linked back to the flavors list) in about 20 seconds, and locating the shop’s 45-year milestone and “A Scoop of Nostalgia” history on the About page in another 20 seconds.
+      </p>
+      <p>
+        <strong>CC Qualitative (Three Words: Welcoming, Playful, Approachable):</strong> Person D described the Carolina Cones prototype as welcoming, playful, and approachable, naming the little train graphic as their favorite feature. Their only minor point of confusion was the milkshake tab redirecting back to the general flavors page rather than listing standalone shake options.
+      </p>
+      <p>
+        <strong>CC WCAG Accessibility:</strong> Person D did not identify any major readability or contrast issues on the Carolina Cones prototype, noting that despite decorative and serif typography, the text remained bold, fun, and easy to read at a glance.
+      </p>
+      <p>
+        <strong>SO Quantitative:</strong> Person D navigated the Seemingly Overzealous prototype efficiently—going straight to the Menu page, opening “Seasonal &amp; Special Scoops,” selecting “The Nutcracker,” and scrolling down to verify the blanket dairy- and gluten-free assurance in 30–35 seconds, before clicking “About” and locating Garrett and Jess’ story in just 10 seconds.
+      </p>
+      <p>
+        <strong>SO Qualitative (Three Words: Nostalgic, Welcoming, Inclusive):</strong> Interestingly, Person D described the Seemingly Overzealous homepage as feeling nostalgic due to its muted color palette—a notable contrast with Carolina Cones’ explicitly retro nostalgia—alongside welcoming and inclusive for its eye-friendly colors and consistent allergen messaging. Their favorite part was how effortlessly they could confirm dietary safety, with only minor confusion when clicking non-linked homepage images expecting them to open the menu.
+      </p>
+      <p>
+        <strong>SO WCAG Accessibility:</strong> Person D raised typography critiques on the Seemingly Overzealous Menu page, pointing out awkward capitalization on the menu heading (specifically how the “S” stood out) and noting that pairing a serif headline with very thin, decorative serif subheadings made smaller text strained to read—recommending clean sans-serif fonts for subheaders and body text.
+      </p>
+
+      <h2>Presentation Feedback &amp; Edits</h2>
+      <p>
+        On 12/08/2026, we presented our Figma prototypes to our fellow peers in CSC 363. The class found our prototypes well-done and was particularly impressed with the train animation for CC, alongside compliments for the two banners highlighting key operational and dietary information for each shop. One peer appreciated our continual emphasis on SO’s dairy-, egg-, and gluten-free menu, noting that it communicates “ice cream for all” as a genuine commitment rather than just a tagline. When asked about pivoting to a minimalist color palette for SO’s prototype, we explained our focus on accessibility: while bright colors and wavy text catch the eye on the original site, they can make body copy harder to read, and our goal was to preserve that welcoming, inclusive spirit while keeping typography clean and straightforward.
+      </p>
+      <p>
+        Holding true to this design stance, we followed peer recommendations to drop the mixed upper/lowercase flavor typography on the SO Menu page in favor of standard, legible casing, and we corrected grammar and punctuation typos across both prototypes. All edits have been implemented and can be viewed in the updated Figma prototypes linked above.
+      </p>
+
+      <h2>Reflection &amp; Conclusion</h2>
+      <p>
+        Overall, we are proud of the work we accomplished. While our prototypes are not exhaustive, we maintained a consistent drive to ensure every frame reflected our personas, scenarios, mood boards, and user testing insights. With more time, we would wire up even more interactive buttons, cards, and tabs across pages—since users naturally expect clickable elements to navigate somewhere—and continue refining visual hierarchy around key banners like CC’s “Closed for Winter” notice and SO’s “Ice Cream for All” promise so they are unmistakable at a glance. Ultimately, this Design Sprint pushed us to look beyond surface aesthetics and keep real users at the center of every decision, making it a rewarding capstone to our semester in CSC 363.
       </p>
     </article>
 
     <nav class="page-nav" aria-label="Page navigation">
       <a href="sprint-3.html">← Previous: Design Sprint #3</a>
+      <a href="index.html">Back to CSC 363 Overview →</a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <p>CSC 363 Final · Jesse Carr</p>
+  </footer>
+</body>
+</html>
+    </article>
+
+    <nav class="page-nav" aria-label="Page navigation">
+      <a href="sprint-3.html">← Previous: Design Sprint #3</a>
+      <a href="index.html">Back to CSC 363 Overview →</a>
     </nav>
   </main>
 
