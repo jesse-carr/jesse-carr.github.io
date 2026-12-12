@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Design Sprint #3 — CSC 363 Final</title>
+  <title>Design Sprint #3: An Expedition to Mars — Jesse Carr</title>
   <style>
     :root {
       --bg: #faf9f6;
@@ -126,7 +126,7 @@
 
     .article-subtitle {
       font-family: Georgia, "Times New Roman", serif;
-      font-size: 1.1rem;
+      font-size: 1.08rem;
       color: var(--muted);
       margin-bottom: 1rem;
     }
@@ -145,7 +145,7 @@
       display: inline-flex;
       align-items: center;
       gap: 0.35rem;
-      padding: 0.35rem 0.8rem;
+      padding: 0.35rem 0.85rem;
       border-radius: 999px;
       background: var(--surface);
       border: 1px solid var(--border);
@@ -160,85 +160,62 @@
       text-decoration: none;
     }
 
-    /* Prose & Images */
+    /* Prose */
     .prose h2 {
-      font-size: 1.4rem;
+      font-size: 1.45rem;
       letter-spacing: -0.015em;
-      margin-top: 2.25rem;
-      margin-bottom: 0.75rem;
+      margin-top: 2.5rem;
+      margin-bottom: 0.85rem;
+      padding-bottom: 0.35rem;
+      border-bottom: 1px solid var(--border);
     }
 
     .prose h3 {
-      font-size: 1.12rem;
-      margin-top: 1.5rem;
-      margin-bottom: 0.5rem;
+      font-size: 1.15rem;
+      letter-spacing: -0.01em;
+      margin-top: 1.75rem;
+      margin-bottom: 0.55rem;
+      color: var(--accent);
     }
 
     .prose p {
       font-family: Georgia, "Times New Roman", serif;
-      font-size: 1.05rem;
-      line-height: 1.75;
+      font-size: 1.04rem;
+      line-height: 1.76;
       color: var(--text);
-      margin-bottom: 1.25rem;
+      margin-bottom: 1.2rem;
     }
 
-    .prose ul,
-    .prose ol {
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: 1.02rem;
-      line-height: 1.7;
-      margin: 0 0 1.4rem 1.4rem;
+    .prose p a {
+      font-weight: 600;
+      text-decoration: underline;
     }
 
-    .prose li {
-      margin-bottom: 0.5rem;
+    .resource-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin: 1.25rem 0 1.75rem;
     }
 
-    .prose blockquote {
-      border-left: 3px solid var(--accent);
-      padding: 0.25rem 0 0.25rem 1.25rem;
-      margin: 1.75rem 0;
-      font-family: Georgia, "Times New Roman", serif;
-      font-style: italic;
-      color: var(--muted);
-    }
-
-    figure {
-      margin: 2rem 0;
-      text-align: center;
-    }
-
-    figure img {
-      max-width: 100%;
-      height: auto;
-      border-radius: 10px;
+    .resource-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      font-size: 0.9rem;
+      font-weight: 600;
+      padding: 0.55rem 0.95rem;
+      border-radius: 8px;
+      background: var(--surface);
       border: 1px solid var(--border);
-      display: block;
-      margin: 0 auto;
+      color: var(--accent);
+      transition: border-color 0.15s ease, background 0.15s ease;
     }
 
-    figcaption {
-      margin-top: 0.6rem;
-      font-size: 0.86rem;
-      color: var(--muted);
-    }
-
-    /* Optional 2-Column Image Grid for Sketches / Before & After */
-    .image-pair {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 1rem;
-      margin: 2rem 0;
-    }
-
-    @media (max-width: 600px) {
-      .image-pair {
-        grid-template-columns: 1fr;
-      }
-    }
-
-    .image-pair figure {
-      margin: 0;
+    .resource-link:hover {
+      border-color: var(--accent);
+      background: var(--tag-bg);
+      text-decoration: none;
     }
 
     /* Bottom Navigation */
@@ -281,50 +258,138 @@
   <main class="article-wrap">
     <header class="article-header">
       <span class="eyebrow">Design Sprint #3</span>
-      <h1>Design Sprint #3 Title</h1>
-      <p class="article-subtitle">A one-sentence subtitle summarizing the challenge or focus of this sprint.</p>
+      <h1>An Expedition to Mars: Our Virtual Reality Experience</h1>
+      <p class="article-subtitle">Building a 6-scene interactive spaceflight and Martian surface exploration experience in A-Frame.</p>
       <div class="meta-row">
-        <span>Jesse Carr · CSC 363</span>
-        <a class="medium-pill" href="https://medium.com/@your-handle/sprint-1" target="_blank" rel="noopener noreferrer">
+        <span>Jesse Carr, Bosisso Charles Takougnadi, Brian Chung, &amp; Danzel Chukwuemeka · CSC 363</span>
+        <a class="medium-pill" href="https://medium.com/@jecarr/an-expedition-to-mars-our-virtual-reality-experience-263a69b9faac?sharedUserId=jecarr" target="_blank" rel="noopener noreferrer">
           Original post on Medium ↗
         </a>
       </div>
     </header>
 
     <article class="prose">
-      <h2>Overview &amp; Problem Space</h2>
+      <h2>Introduction</h2>
       <p>
-        Paste your introductory paragraphs from Medium here. Keep paragraphs concise so they read
-        smoothly on desktop and mobile screens.
+        For this design sprint, we wanted to make something out of this world (the pun was absolutely intended). Our team decided to create a VR experience of Mars exploration where the user will start inside a spaceship on Earth, lift off to Mars, &amp; explore life on Mars after landing. We wanted the experience to be as immersive and creative as possible so throughout the project we included a lot of interactivity for the user and tried our best to convey our creative thoughts/goals onto the design of each scene.
       </p>
 
-      <h2>Process &amp; Iteration</h2>
+      <h2>Brainstorming &amp; Planning</h2>
+
+      <h3>Preliminary Sketches</h3>
       <p>
-        Walk through your brainstorming, sketching, prototyping, and user testing steps.
+        During the beginning stages of the project, we wanted to lay out what this trip to Mars would look like so we created a few rough sketches of the story we wanted to relay in this VR experience. In Scene 1 on the far left, we sketched out the user looking out the window of the spaceship getting ready for liftoff to Mars. Once the user clicks on the “Lift Off” button, the experience moves into Scene 2 where the user is looking into outer space, seeing various stars and planets before heading to Mars. We quickly realized that this transition was too abrupt, so we included Scenes 2.1 and 2.2. In these scenes, the user witnesses the ascent from Earth through the stratosphere into space, followed by a gradual descent onto Mars after passing through the solar system. The experience ends with Scene 3 where the user lands on Mars and is able to explore life there through interactivity. We knew that we wanted the final scene to highlight our creative thoughts so there was a strong emphasis on making Mars “how we want it to be.”
+      </p>
+      <p>
+        In our second iteration of brainstorming we wanted a more concrete creative direction, in order to nicely facilitate the work between the team. Taking the sketches from our whiteboard, we independently wrote out descriptions of each scene. For example, in Scene 4 Mars, the description is as follows: “There is a frontal view of Mars that is being viewed from the cockpit of an astronaut with a control panel attached, please label it Scene 4 with a 04 whilst the view of Mars is in first person but with a parallel perspective and zoom; please implement a sketch of the image.” The descriptions of the scenes were then plugged into Gemini to create a mock image that could then be taken by members of our team to individualize to their liking (Color, Sound Design, Audio, Interactivity). This method allowed us to work on a coherent creative direction whilst providing a degree of creativity and flexibility for each team member.
       </p>
 
-      <!-- Single Full-Width Image Example -->
-      <figure>
-        <img src="images/sprint1-main.png" alt="Descriptive alt text for your Sprint 1 screenshot or sketch" />
-        <figcaption>Figure 1: Caption describing your prototype, wireframe, or user flow.</figcaption>
-      </figure>
+      <h3>Scene 1 Prototype</h3>
+      <p>
+        After the sketches, we decided to make cleaner prototypes so that we could get a better idea as to what we wanted in each scene and make our lives easier by knowing what exactly to translate over. In this first scene titled “Launch pad,” the user is inside the spaceship getting ready for liftoff into space. Here you see that the spaceship has a control center that has the following buttons from left to right: “Skip Ascent,” “Flight Systems,” “Launch,” &amp; “Flight Systems.” This not only adds a layer of organization to the spaceship itself, but it also provides interactivity for the user—letting them feel as though they are truly an astronaut on a mission to Mars. The user is also looking out onto Earth for the last time before liftoff. When building this out, we planned to add more elements to make the Earth landscape look more like “Earth,” such as trees, houses, and hills.
+      </p>
 
-      <!-- Side-by-Side Image Pair Example (Delete if not needed) -->
-      <div class="image-pair">
-        <figure>
-          <img src="images/sprint1-before.png" alt="Initial sketch or early wireframe" />
-          <figcaption>Initial sketch</figcaption>
-        </figure>
-        <figure>
-          <img src="images/sprint1-after.png" alt="Refined prototype after feedback" />
-          <figcaption>Refined iteration</figcaption>
-        </figure>
+      <h3>Scene 2 Prototype</h3>
+      <p>
+        In Scene 2, the priority was to emphasize the transition away from the launchpad into outer space. In order to increase the realism of the experience and to better simulate space travel, various layers of the atmosphere were implemented from the stratosphere all the way to the exosphere. The user in this scene (“Earth &gt; stratosphere &gt; space”) experiences these transitions while the same controls outlined in the first scene are preserved. Following the transition out of the launchpad, the user’s view shows an outline of Earth. In our finalized implementation we planned to model a more realistic Earth that renders the oceans and continents dynamically as the user looks into different portions of the globe, paired with richer sound design and audio to enhance entertainment.
+      </p>
+
+      <h3>Scene 3 Prototype</h3>
+      <p>
+        When creating the Scene 3 prototype, the primary design objective was to convey a sense of prolonged isolation during interplanetary transit. Unlike the upward vertical motion of the atmosphere ascent, this segment utilizes a slow, ambient drift where surrounding planets and stars fly past the spacecraft viewport to give users a feel for speed in space. The user interacts with the navigation UI and buttons to either explore space or immediately jump to Mars with “Skip Ascent.” For the final product, we planned to incorporate dynamic lighting shifts from distant planets and interactive window toggles that let users inspect orbital points on passing planets, making the lengthy trip to Mars feel engaging rather than passive.
+      </p>
+
+      <h3>Scene 4 Prototype</h3>
+      <p>
+        In Scene 4, the design’s main focus is entirely toward spatial scaling and anticipating tension as the destination planet, Mars, comes into view. Rather than maintaining a fixed horizon, the visualization scales Mars rapidly across the forward field of view, creating a sense of deceleration and orbital capture. The user engages directly with the purple button to land the spacecraft onto Mars. Moving into final implementation, we planned to integrate atmospheric vibration feedback and real-time surface-scanning overlays to heighten the immersive gravity of humanity’s arrival.
+      </p>
+
+      <h3>Scene 5 Prototype</h3>
+      <p>
+        While brainstorming Scene 5, we wanted to create an immersive transition from space travel to arriving on Mars. We planned a futuristic cockpit with a wide front window, control panel, cyan lighting, and a clear view of the Martian landscape ahead, accompanied by visual and audio effects as the spaceship gradually decelerates onto the Martian surface. We incorporated a landing button labeled “PRESS TO LAND” which enables users to initiate the landing sequence themselves—making the experience as tangible as possible by letting users participate in the landing rather than simply watching a scene change.
+      </p>
+
+      <h3>Scene 6 Prototype</h3>
+      <p>
+        Upon landing on Mars, any space explorer would expect a tour of the planet. First, the exploration journey needed to feel like a natural continuation starting right from the cockpit—exiting the spaceship and stepping onto Mars’ surface. We planned for Mars to have a futuristic small village look, with housing, infrastructure, a road extending into the distance, and a dusty reddish-orange landscape with no vegetation so users immediately recognize the Martian terrain. Additional implementations included walking controls and interactive elements encouraging users to move around and explore what human settlements on Mars in 2036 might feel like.
+      </p>
+
+      <h2>Target Users</h2>
+      <p>
+        Going to Mars, let alone going to space, isn’t something that the average person can do whenever they feel like it, so we wanted to make an experience that would not only change that idea but also add our own creative twist to it. Although the user isn’t literally going to Mars, we wanted this experience to make the user feel like they are, which is why we incorporated interactive features in all of our scenes. That continual engagement helps users feel so invested in the world of space and Mars that they forget about being on Earth for however long they’re in our world.
+      </p>
+      <p>
+        This extends to the creative side as well. Since we’re the ones creating the experience, we have a lot of creative freedom in terms of what we want our world to be. Without breaking the laws of physics, we leaned into world-building on Mars—imagining futuristic architecture and UFOs flying around so users stay engaged in a creative depiction of Mars rather than standard rocky terrain alone.
+      </p>
+
+      <h2>Build Out</h2>
+      <p>
+        Once we had a blueprint for how we wanted to create this experience, we got into building it out. We utilized A-Frame because it worked well within our time constraints and aligned with our group’s familiarity with HTML and JavaScript. One area where we exercised caution was avoiding heavy animated 3D avatars in favor of prioritizing smooth performance—preferring fluid transitions across all scenes rather than one overloaded scene that slows down the rest.
+      </p>
+      <p>
+        We also utilized AI tools—Google Gemini, Microsoft Copilot, and ChatGPT—to assist with our build-out. Google Gemini was primarily used as a starting point to help structure Scene 1 and set the tone for the rest of the scenes. We uploaded reference images of space, Earth, and spacecraft control centers and emphasized building within A-Frame’s strengths so runtime performance stayed fast.
+      </p>
+
+      <h2>Final Product &amp; Demo Video</h2>
+      <p>
+        Explore the live <a href="https://jesse-carr.github.io/vr-ds-2026/" target="_blank" rel="noopener noreferrer">VR project</a> or watch our full <a href="https://drive.google.com/file/d/18RhrBacv2pQHyTNORyW6uBkPvdgA_ei4/view?usp=sharing" target="_blank" rel="noopener noreferrer">demo video</a>.
+      </p>
+      <div class="resource-bar">
+        <a class="resource-link" href="https://jesse-carr.github.io/vr-ds-2026/" target="_blank" rel="noopener noreferrer">
+          Launch Live VR Experience ↗
+        </a>
+        <a class="resource-link" href="https://drive.google.com/file/d/18RhrBacv2pQHyTNORyW6uBkPvdgA_ei4/view?usp=sharing" target="_blank" rel="noopener noreferrer">
+          Watch Demo Video ↗
+        </a>
       </div>
 
-      <h2>Key Takeaways &amp; Reflection</h2>
+      <h3>Scene 1</h3>
       <p>
-        Summarize what worked, what you would change next time, and how this sprint shaped your
-        broader design manifesto.
+        This scene marks the beginning of the user’s expedition to Mars, where they sit inside the spaceship looking out the window at Earth. One key change in our final product was removing the user’s “arms” depicted in early sketches, since all actions are performed using the keyboard/mouse on desktop and gaze/reticle on mobile.
+      </p>
+      <p>
+        Looking out the window, the user views Earth one last time before liftoff—complete with another rocket in the distance on the right and a NASA-style launch facility on the left. On the spaceship’s control center are three buttons from left to right: “Skip Ascent Hold/Close Eyes,” “Launch,” &amp; “Flight Systems Earth -&gt; Mars.” Pressing “Launch” triggers liftoff audio, and after a few seconds the spaceship ascends past the clouds and stratosphere into outer space.
+      </p>
+
+      <h3>Scene 2</h3>
+      <p>
+        In addition to refinements in color, sound design, and model dimensions, Scene 2 introduced two major upgrades: gaze-based hovering interactivity for mobile VR and a more robust rendering of Earth. On mobile, where users cannot click with a mouse, we built a dwell-to-select system signified by a small blue circle tracking the user’s line of sight. Pausing on a button displays “Hold to Select” alongside a visual progress ring confirming selection progress. While rendering exact continental coastlines ran into coastline-paradox geometry limits, adding copyright-free space audio—<em>Space Flight</em> by <a href="https://opengameart.org/content/space-flight" target="_blank" rel="noopener noreferrer">wipics</a> and <em>Low engine/cabin hum</em> by <a href="https://kenney.nl/assets/sci-fi-sounds" target="_blank" rel="noopener noreferrer">Kenney</a>—elevated the atmosphere during the ascent.
+      </p>
+
+      <h3>Scene 3</h3>
+      <p>
+        For Scene 3, implementation focused on building an interactive solar system visualizer to represent the deep-space cruise phase. Rather than a static ambient background, the main viewport features a centered scale model of the solar system with orbital planets surrounding the sun. The scene preserves the shared mobile gaze-based selection system so users can hover over interface controls and side panels, offering both transit status text and accessibility options like skipping the long cruise via hypersleep, backed by ambient space sound design.
+      </p>
+
+      <h3>Scene 4</h3>
+      <p>
+        Scene 4 shifts focus to the final approach, rendering Mars directly ahead as the central focal point of the environment. It preserves the established control scheme and side-panel layout across desktop and mobile inputs while updating the UI overlay to “MARS APPROACH,” giving users clear visual feedback alongside controls like the pink “Land” button to initiate final descent.
+      </p>
+
+      <h3>Scene 5</h3>
+      <p>
+        Scene 5 represents spacecraft arrival and landing on the Martian surface, featuring a full cockpit with walls, ceiling, floor, and controls, Mars visible ahead against a starry sky, live distance readouts, landing audio, and a prominent “PRESS TO LAND” control.
+      </p>
+      <p>
+        Instructions in the left corner direct the user to the “LAND” control; hovering over the purple button enlarges it and changes the cursor to a hand pointer. Pressing it triggers the descent sequence, lowering the camera toward Mars’ surface before automatically transitioning into Scene 6 for surface exploration.
+      </p>
+
+      <h3>Scene 6</h3>
+      <p>
+        Upon landing, an “EXPLORE” button lets users step out onto Mars’ reddish terrain surrounded by varied futuristic habitat structures with doors and windows, using a first-person camera with full directional movement. While still inside the spaceship, users can drag around to survey the colony outside. On desktop, pressing the forward and directional keys lets users walk across Mars; on mobile, users look at and away from controls to activate or deactivate movement.
+      </p>
+
+      <h2>Class Feedback</h2>
+      <p>
+        After completing the VR experience (primarily testing the desktop version), we gathered feedback from classmates on the journey from Earth to Mars. Overall, peers enjoyed the immersive feel and suggested exciting future expansions—such as multiplayer support to see other VR travelers in space or additional destinations like the Moon. Evaluators also noted that our scene transitions felt smooth and natural, with stationary decision points giving users control over pacing.
+      </p>
+      <p>
+        One key usability improvement came from testing the final Mars exploration scene. We originally placed a large navigation guide directly in front of the user to click on specific destinations on Mars, but testers found that it obstructed their view and forced them to constantly move their reticle around buildings to re-trigger it. After discussing this with Dr. Williams, we removed the floating guide completely since users can already walk freely anywhere in the environment—dramatically improving visual clarity and freedom to explore.
+      </p>
+
+      <h2>Conclusion</h2>
+      <p>
+        This design sprint allowed us to tap into our creative minds and envision the exact experience we wanted to convey to users. Establishing our design goal at the very beginning gave us a clear anchor throughout every step of sketching, prototyping, and building in A-Frame. We also gained a deeper appreciation for balancing immersion and interactivity in VR: knowing we wanted users to feel like they were traveling through space without ever stepping into a real spacecraft helped us prioritize engaging controls without overwhelming or boring them. Staying anchored to that vision enabled us to craft an enjoyable VR experience that balances atmospheric immersion with user agency.
       </p>
     </article>
 
