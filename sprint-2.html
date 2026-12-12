@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Design Sprint #2 — CSC 363 Final</title>
+  <title>Design Sprint #2: Visualizing Carbon Emissions Across the World — Jesse Carr</title>
   <style>
     :root {
       --bg: #faf9f6;
@@ -126,7 +126,7 @@
 
     .article-subtitle {
       font-family: Georgia, "Times New Roman", serif;
-      font-size: 1.1rem;
+      font-size: 1.08rem;
       color: var(--muted);
       margin-bottom: 1rem;
     }
@@ -145,7 +145,7 @@
       display: inline-flex;
       align-items: center;
       gap: 0.35rem;
-      padding: 0.35rem 0.8rem;
+      padding: 0.35rem 0.85rem;
       border-radius: 999px;
       background: var(--surface);
       border: 1px solid var(--border);
@@ -160,85 +160,84 @@
       text-decoration: none;
     }
 
-    /* Prose & Images */
+    /* Prose */
     .prose h2 {
-      font-size: 1.4rem;
+      font-size: 1.45rem;
       letter-spacing: -0.015em;
-      margin-top: 2.25rem;
-      margin-bottom: 0.75rem;
+      margin-top: 2.5rem;
+      margin-bottom: 0.85rem;
+      padding-bottom: 0.35rem;
+      border-bottom: 1px solid var(--border);
     }
 
     .prose h3 {
-      font-size: 1.12rem;
-      margin-top: 1.5rem;
-      margin-bottom: 0.5rem;
+      font-size: 1.15rem;
+      letter-spacing: -0.01em;
+      margin-top: 1.85rem;
+      margin-bottom: 0.6rem;
+      color: var(--accent);
     }
 
     .prose p {
       font-family: Georgia, "Times New Roman", serif;
-      font-size: 1.05rem;
-      line-height: 1.75;
+      font-size: 1.04rem;
+      line-height: 1.76;
       color: var(--text);
-      margin-bottom: 1.25rem;
+      margin-bottom: 1.2rem;
     }
 
-    .prose ul,
-    .prose ol {
+    .prose p a {
+      font-weight: 600;
+      text-decoration: underline;
+    }
+
+    .prose ul {
       font-family: Georgia, "Times New Roman", serif;
-      font-size: 1.02rem;
+      font-size: 1.01rem;
       line-height: 1.7;
       margin: 0 0 1.4rem 1.4rem;
     }
 
     .prose li {
-      margin-bottom: 0.5rem;
+      margin-bottom: 0.55rem;
     }
 
-    .prose blockquote {
-      border-left: 3px solid var(--accent);
-      padding: 0.25rem 0 0.25rem 1.25rem;
-      margin: 1.75rem 0;
-      font-family: Georgia, "Times New Roman", serif;
-      font-style: italic;
-      color: var(--muted);
-    }
-
-    figure {
-      margin: 2rem 0;
-      text-align: center;
-    }
-
-    figure img {
-      max-width: 100%;
-      height: auto;
-      border-radius: 10px;
-      border: 1px solid var(--border);
-      display: block;
-      margin: 0 auto;
-    }
-
-    figcaption {
-      margin-top: 0.6rem;
+    .task-badge {
+      display: inline-block;
       font-size: 0.86rem;
-      color: var(--muted);
+      font-weight: 600;
+      color: var(--accent);
+      background: var(--tag-bg);
+      padding: 0.25rem 0.65rem;
+      border-radius: 6px;
+      margin-bottom: 0.75rem;
     }
 
-    /* Optional 2-Column Image Grid for Sketches / Before & After */
-    .image-pair {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 1rem;
-      margin: 2rem 0;
+    .resource-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin: 1.25rem 0 1.75rem;
     }
 
-    @media (max-width: 600px) {
-      .image-pair {
-        grid-template-columns: 1fr;
-      }
+    .resource-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      font-size: 0.9rem;
+      font-weight: 600;
+      padding: 0.55rem 0.95rem;
+      border-radius: 8px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--accent);
+      transition: border-color 0.15s ease, background 0.15s ease;
     }
 
-    .image-pair figure {
-      margin: 0;
+    .resource-link:hover {
+      border-color: var(--accent);
+      background: var(--tag-bg);
+      text-decoration: none;
     }
 
     /* Bottom Navigation */
@@ -281,56 +280,165 @@
   <main class="article-wrap">
     <header class="article-header">
       <span class="eyebrow">Design Sprint #2</span>
-      <h1>Your Design Sprint #2 Title</h1>
-      <p class="article-subtitle">A one-sentence subtitle summarizing the challenge or focus of this sprint.</p>
+      <h1>Visualizing Carbon Emissions Across the World</h1>
+      <p class="article-subtitle">Exploring analytical and persuasive data visualization approaches to global CO2 emissions (1992–2018).</p>
       <div class="meta-row">
-        <span>Jesse Carr · CSC 363</span>
-        <a class="medium-pill" href="https://medium.com/@your-handle/sprint-1" target="_blank" rel="noopener noreferrer">
+        <span>Shannon Hendrick, Jesse Carr, and Justin Caudle · CSC 363</span>
+        <a class="medium-pill" href="https://medium.com/@jecarr/visualizing-carbon-emissions-across-the-world-df899625c376?sharedUserId=jecarr" target="_blank" rel="noopener noreferrer">
           Original post on Medium ↗
         </a>
       </div>
     </header>
 
     <article class="prose">
-      <h2>Overview &amp; Problem Space</h2>
+      <h2>Overview</h2>
       <p>
-        Paste your introductory paragraphs from Medium here. Keep paragraphs concise so they read
-        smoothly on desktop and mobile screens.
+        Carbon dioxide emission is an important driver of global climate change. There are many publicly available sources of carbon dioxide emissions data, but there are challenges associated with understanding and comparing a country’s carbon dioxide emissions to world totals. Other large data sources provide relevant information, but presenting information in purely numeric form is not the best approach for sharing insights about trends in the data.
+      </p>
+      <p>
+        Our team explored methods for presenting information about carbon dioxide emissions worldwide. We created two interactive designs using the same data—one information tool and one persuasion tool—to communicate information about carbon dioxide emissions worldwide. The analytical visualization was designed to help users explore and compare data for different countries and identify other patterns. The persuasive visualization was designed to help users remember emissions data and reflect on the impact of human activity on the environment. This project allows us to learn how visual design factors, including color, size, arrangement, and interaction, affect human processing of information.
       </p>
 
-      <h2>Process &amp; Iteration</h2>
+      <h2>Our Data Source</h2>
       <p>
-        Walk through your brainstorming, sketching, prototyping, and user testing steps.
+        Our group chose a dataset from CORGIS that provided data on global carbon dioxide emissions from 1992 to 2018. We selected this dataset because we felt that our classmates would feel connected to the growing problem of global warming. We reasoned that having this familiarity with the topic would make them more inclined to interact with our visualizations. To see a more in-depth description of our dataset, click the link below:
       </p>
-
-      <!-- Single Full-Width Image Example -->
-      <figure>
-        <img src="images/sprint1-main.png" alt="Descriptive alt text for your Sprint 1 screenshot or sketch" />
-        <figcaption>Figure 1: Caption describing your prototype, wireframe, or user flow.</figcaption>
-      </figure>
-
-      <!-- Side-by-Side Image Pair Example (Delete if not needed) -->
-      <div class="image-pair">
-        <figure>
-          <img src="images/sprint1-before.png" alt="Initial sketch or early wireframe" />
-          <figcaption>Initial sketch</figcaption>
-        </figure>
-        <figure>
-          <img src="images/sprint1-after.png" alt="Refined prototype after feedback" />
-          <figcaption>Refined iteration</figcaption>
-        </figure>
+      <div class="resource-bar">
+        <a class="resource-link" href="https://corgis-edu.github.io/corgis/csv/global_emissions/" target="_blank" rel="noopener noreferrer">
+          Global Emissions Data (CORGIS) ↗
+        </a>
       </div>
-
-      <h2>Key Takeaways &amp; Reflection</h2>
       <p>
-        Summarize what worked, what you would change next time, and how this sprint shaped your
-        broader design manifesto.
+        The data included key attributes such as global share of CO2 emissions, CO2 production totals, and also broke down CO2 emissions by industry like coal or oil. Additionally, the dataset provided valuable information about the countries in the set, offering population and GDP. The data was aggregated by country and sorted into descending year order, which allowed us to easily sort through the countries.
+      </p>
+
+      <h2>Ideation for Analysis Visualization</h2>
+
+      <h3>Design Sheet #1: Ideation</h3>
+      <p>
+        <strong>Description:</strong> This sheet served as our initial group brainstorming session to gather our thoughts and map our ideas. We began by briefly describing the dataset and naming any key attributes we wanted to focus on. Then, we moved into actual sketches of different visualizations. We bounced different ideas off of each other and sketched out the ones we liked best. Since our data spanned the entire globe, we thought it was important to include various maps showing the distribution of emissions. This was the time to be creative and say any ideas that came to mind to figure out the best ways to show carbon emissions. We then categorized, refined, and combined our ideas into three main visualizations that would guide our project.
+      </p>
+      <p><strong>Key Points:</strong></p>
+      <ul>
+        <li><strong>Map Visualizations:</strong> Choropleth map of the globe that could then be broken down by country to show overall carbon emissions, plus an overview of distribution using a bubble map.</li>
+        <li><strong>Bar chart + Smoke plot:</strong> More creative to make the visualization fun for viewers, combining a stacked bar chart with a factory visual showing a more detailed breakdown of emissions by country.</li>
+        <li><strong>Timeline Trends:</strong> Important to have year sliders to show how emissions have changed over the 25-year stretch.</li>
+      </ul>
+
+      <h3>Design Sheet #2: World to Country View</h3>
+      <span class="task-badge">Task: Explore the amount of CO2 emissions countries emit between 1992–2018</span>
+      <p>
+        <strong>Description:</strong> This visualization is a choropleth world map that displays the total amount of emissions a country produces in a given year using color. The opacity of the color in a specific country is determined by its total compared to other countries—the more emissions a country produces, the darker its color is. This allows the user to see which countries are heavily contributing to global warming with their production and which countries are changing course and limiting their emissions. When the user first sees the globe, they can move the globe around and select a country they’re interested in (if a country’s data isn’t available, the user will not be able to select it and there won’t be any color on it). Upon selection, the visualization zooms into the specified country and the user can use the Year slider to move between 1992–2018 with the color on the country responding accordingly.
+      </p>
+      <p>
+        <strong>Discussion:</strong> This visualization is a great way for a user to get entry-level knowledge about global emissions. Having the world map containing all the countries gives a “fun” adventure for the user as there’s lots of variety. At the same time, this could be overwhelming for the user and could prove difficult if they aren’t well-versed in geography.
+      </p>
+
+      <h3>Design Sheet #3: Global Overview</h3>
+      <span class="task-badge">Task: Provide an overview of the amount of CO2 emissions to visualize the scale</span>
+      <p>
+        <strong>Description:</strong> This is a bubble map of the world showing the distribution of carbon emissions across the globe. The larger the bubble, the higher the CO2 emissions in that country. This visualization also has a hover feature that pulls up the specified country’s population, GDP, and emission percentage. Similar to our second design sheet, this allows users to see where clusters of high emissions lie throughout the world. It exemplifies which countries contribute most significantly to global warming. By providing the hover box with information on the country, users can begin to make possible connections between things like population and CO2 emission share.
+      </p>
+      <p>
+        <strong>Discussion:</strong> While this map is visually appealing, it is also quite similar to our second design sheet idea. This version provides valuable information and gives users a sense of the scale of this issue. It also does not overwhelm users with information and is simple to navigate. However, after taking all discussion and feedback into account, we ultimately pivoted away from this visual as we found it repetitive.
+      </p>
+
+      <h3>Design Sheet #4: Stacked Area Chart</h3>
+      <span class="task-badge">Task: Compare CO2 emissions data for countries from 1992 to 2018 and provide data on individual countries’ proportions of global CO2 emissions</span>
+      <p>
+        <strong>Description:</strong> This visualization is a stacked area chart that displays CO2 emissions by country over time. The x-axis represents years from 1992 to 2018, and the y-axis represents total CO2 emissions. Colors are used to represent different countries’ CO2 emissions, and the size of each colored area corresponds to the amount of CO2 emissions for that country. These colored areas are stacked to show CO2 emissions for multiple countries on the same chart. Interactive features include the ability to hover over countries’ colored areas to learn more about their CO2 emissions in a particular year and to click countries off and on in the chart legend to better view information about selected countries. Our main goal in creating this visualization was to communicate that a few countries account for most of the world’s CO2 emissions and that CO2 emissions are increasing globally.
+      </p>
+      <p>
+        <strong>Discussion:</strong> This visualization appears to be an effective way to display information about CO2 emissions by country because it allows viewers to compare a country’s emissions with global trends in a single image. Color coding and other techniques are used to differentiate information about different countries in the visualization, and a stacked area graph shows how the emissions of multiple countries combine over time. Benefits include making it easier for users to grasp the scale of CO2 emissions without numbers. Drawbacks include usability issues that may arise with a large number of countries displayed, as well as difficulty comparing data from the middle of a stacked area graph without a common baseline. Steps to improve this visualization include reducing the number of countries displayed at one time and offering users the option to select countries for comparison.
+      </p>
+
+      <h3>Design Sheet #5: Final Realization</h3>
+      <p>
+        Our final design sheet drew on elements from previous design sheets. The visualization is a dashboard consisting of the world choropleth map (what the user sees first), a stacked bar chart that displays a selected country’s CO2 emission breakdown from 1992–2018, and a stacked area chart displaying the top 5 countries’ global share of emissions from 1992–2018. Selecting a country on the world map “locks” the stacked bar chart to that specific country, and clicking on the country again “unlocks” it. Tooltips activated when hovering over the bars in the stacked bar chart and the area of a specific country in the stacked area chart provide further clarity on the dataset. This visualization provides not only a strong overview of global emissions, but also the opportunity to delve deeper and uncover insights.
+      </p>
+
+      <h2>Final Analysis Visualization</h2>
+      <p>
+        For the final visualization dashboard, <a href="https://jesse-carr.github.io/hci/" target="_blank" rel="noopener noreferrer">linked here</a>, we focused on providing a detailed overview of emissions production across countries using the world choropleth map, while highlighting specifics within a selected country using a stacked bar chart of its CO2 emission breakdown. The stacked area chart provides another layer of detail by highlighting the global share of emissions among the top 5 emitters. Functions like selecting a country on the choropleth map, clicking the play animation to watch CO2 emissions evolve over time, filtering specific emission sources or countries in the stacked bar and stacked area charts, and hovering for tooltips give users multiple ways to explore and analyze the data.
+      </p>
+      <p>We had an opportunity to further strengthen our visualizations after class presentations and tackled the following:</p>
+      <ul>
+        <li><strong>Stacked Area Chart:</strong> For our Top 10 Emitters Breakdown visualization, we originally had the x-axis as the 10 countries rather than time. Dr. Williams advised us that time is the conventional measurement for a stacked area chart, so we updated the chart to follow the time convention and grouped each country’s breakdown into related hues. We also reduced the number of countries from ten to five so the chart is much cleaner to read.</li>
+        <li><strong>Floating Year on Choropleth Map:</strong> In the Geography visualization, clicking the play sequence caused years to display as floats—so stopping the simulation might show “2003.7.” Since that isn’t how people read years, we kept the float calculation in the backend for smooth animation runtime while displaying rounded integers on the page.</li>
+        <li><strong>Adding Indicators to Filter Features:</strong> In both the Time Series and Top 5 Emitters Breakdown visualizations, users could click legend items to filter specific emissions and countries, but there was no clear visual cue indicating interactivity. We added checkboxes next to each emission type and country along with a legend tip: <em>“Legend Tip: Click any legend item to toggle/hide it, or double-click to isolate that specific series.”</em></li>
+        <li><strong>Severity Score Calculation:</strong> The Geography visualization calculates a severity score for each country to determine its color intensity. Using a raw sum (CO2 total + N2O + CH4) made it hard to distinguish moderate emitters because countries like China and the US are so much larger. Switching to a logarithmic calculation allowed clearer visual differentiation across the choropleth map.</li>
+      </ul>
+
+      <h2>Ideation for Persuasive Visualization</h2>
+
+      <h3>Design Sheet #1: Ideation</h3>
+      <p>
+        <strong>Description:</strong> Our first design sheet for the persuasive visualizations followed a similar process to our analytical ideation. After describing the dataset and laying out key attributes, we began sketching ideas on paper. We struggled with the persuasive aspect at first and went through multiple iterations—starting with a world heat map, then moving toward country-to-country variation across sectors like gas, oil, coal, and flaring, as well as line graphs and stacked area charts over time.
+      </p>
+      <p><strong>Key Points:</strong></p>
+      <ul>
+        <li><strong>User Interaction:</strong> Allow users to click on the map to reveal the line graph so they are active participants rather than passive viewers.</li>
+        <li><strong>Trends + Proportions:</strong> Show how carbon emissions ebb and flow over time while breaking down what drives total carbon emissions.</li>
+      </ul>
+
+      <h3>Design Sheet #2: Kinds of Emissions</h3>
+      <span class="task-badge">Task: Compare the different kinds of emissions a specific country produced between 1992–2018</span>
+      <p>
+        <strong>Description:</strong> This visualization is a stacked bar chart displaying the various CO2 emissions a specific country produced between 1992–2018, with years on the x-axis and emissions total in kilotons on the y-axis. Each emission type is represented in a distinct color (differentiated by pencil shading patterns in the initial sketch for Coal, Gas, Oil, and Flaring). Users could step through year ranges with left/right arrows and switch countries via a searchable dropdown menu, telling the story of what drives a country’s high emissions or which sector led to a major decrease.
+      </p>
+      <p>
+        <strong>Discussion:</strong> While breaking down emission types adds valuable granularity, flipping back and forth with arrows makes it inconvenient to compare years more than six years apart. Displaying all years at once or enabling smooth scrolling is a much stronger approach.
+      </p>
+
+      <h3>Design Sheet #3: Smoke Plot</h3>
+      <span class="task-badge">Task: Compare CO2 emissions across countries (1992–2018) while showing each country’s contributing sources</span>
+      <p>
+        <strong>Description:</strong> This visualization combines a horizontal bar chart with illustrations of smoke rising from industrial buildings. Each country has its own industrial structure, and the length of the smoke represents total CO2 emissions produced by that country, color-coded by emission source (coal, oil, natural gas, cement, and flaring). Users can hover over a country’s smoke for exact values and scrub a year slider between 1992 and 2018. By replacing standard bars with industrial smoke, we aimed to connect numerical data to a familiar visual metaphor of pollution.
+      </p>
+      <p>
+        <strong>Discussion:</strong> Combining bar chart accuracy with industrial smoke makes differences immediately recognizable. One concern is that smoke shapes can make comparing exact values harder when countries have similar totals, and CO2 itself is invisible—meaning clear labels are essential so viewers interpret the visual metaphor accurately.
+      </p>
+
+      <h3>Design Sheet #4: Top 5 Contenders</h3>
+      <span class="task-badge">Task: Show the world’s top 5 CO2 emissions leaders compared to the rest of the world</span>
+      <p>
+        <strong>Description:</strong> This sketch was a simple pie chart comparing the world’s top 5 emitters against the rest of the globe in 2018, illustrating that just five countries account for over half (57.8%) of global CO2 emissions, paired with hover details for population, GDP, and global share.
+      </p>
+      <p>
+        <strong>Discussion:</strong> This sketch became the foundation of our final persuasive visualization. After group discussion and feedback, we moved away from the pie chart format itself while keeping the central narrative of the top 5 emitters accounting for over half of global emissions.
+      </p>
+
+      <h3>Design Sheet #5: Final Realizations</h3>
+      <p>
+        Our final design sheet evolved directly from feedback on our early sketches. Once we clarified what makes a visualization persuasive, we pivoted from a purely analytical dashboard toward an interactive story that engages viewers directly.
+      </p>
+      <p>
+        The experience begins as a game asking viewers which countries they think are the top 5 emitters. After selecting their countries, viewers estimate what percentage of global emissions those five countries represent and press reveal to see the actual answers. Next, a factory smoke-plume bar chart displays the top 5 countries’ global share of CO2 emissions, followed by a scatterplot of the top 20 emitters comparing total CO2 emissions against per capita emissions.
+      </p>
+
+      <h2>Final Persuasive Visualization</h2>
+      <p>
+        Our final visualization, <a href="https://shhendrick24.github.io/DS--2-Viz/" target="_blank" rel="noopener noreferrer">linked here</a>, encourages users to think critically about worldwide carbon dioxide emissions through an interactive prediction experience. Prompting users to guess the five largest CO2-emitting countries and estimate their combined global share before revealing actual figures helps uncover common misconceptions. Including both total and per capita emissions across countries gives participants richer context and makes international variations far more memorable.
+      </p>
+      <ul>
+        <li><strong>Changes from Final Design Sheet to Implementation:</strong> Originally, the reveal button jumped straight to the charts, leaving players unsure how well they did. We added a dedicated results summary scored out of 100 points (50 points for picking the top five emitters at 10 points each, and 50 points based on closeness to the real combined share of 57.6%). We also added a year slider to the scatterplot and explicit percentage labels on the smoke plot.</li>
+        <li><strong>Changes from Class Feedback:</strong> After class presentations, we replaced the scatterplot’s confusing log scale and extra gridlines with a clean linear scale, added 0% and 100% endpoint labels to the guess slider, added a search bar and country flags to the country-selection step, and added a Play/Pause smoke animation toggle so computers with “Reduce Motion” enabled still display full-height smoke plumes clearly.</li>
+      </ul>
+
+      <h2>Demo Video &amp; Reflection</h2>
+      <div class="resource-bar">
+        <a class="resource-link" href="https://drive.google.com/file/d/18HbK-NyIFkoWw1_N4G9z7vl26Lm3O15W/view?usp=sharing" target="_blank" rel="noopener noreferrer">
+          Watch Demo Video of Visualizations ↗
+        </a>
+      </div>
+      <p>
+        The analytical and persuasive visualizations are both powerful in their own ways. In our analytical visualization, the information is immediately presented up front—you see a map shaded in varying intensities and start exploring variables, though deeper exploration carries a bit of a learning curve for users unfamiliar with the dataset. That is the beauty of the persuasive visualization: even though it uses the exact same dataset, the narrative arc it builds to capture the user’s attention is completely different. Starting off with a quick, engaging quiz about the 5 biggest CO2 emitters eases users into the data regardless of their prior background. By the time they see their score and click “Click to see more,” they already have context that carries into the smoke-tower chart and scatterplot. Neither approach is inherently superior—what matters is knowing your audience and choosing the visual story that serves them best. Working through this challenge as a group was a great introduction to the craft of Data Visualization.
       </p>
     </article>
 
     <nav class="page-nav" aria-label="Page navigation">
-      <a href="manifesto.html">← Previous: Design Sprint #1</a>
-      <a href="sprint-2.html">Next: Design Sprint #3 →</a>
+      <a href="sprint-1.html">← Previous: Design Sprint #1</a>
+      <a href="sprint-3.html">Next: Design Sprint #3 →</a>
     </nav>
   </main>
 
