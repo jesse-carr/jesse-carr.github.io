@@ -204,6 +204,32 @@
       margin: 0 auto;
     }
 
+    .side-by-side {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 0.9rem;
+      align-items: start;
+    }
+
+    .side-by-side img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      display: block;
+    }
+
+    @media (max-width: 640px) {
+      .side-by-side {
+        grid-template-columns: 1fr;
+      }
+
+      .side-by-side img {
+        height: auto;
+      }
+    }
+
     figcaption {
       margin-top: 0.6rem;
       font-size: 0.86rem;
@@ -286,12 +312,6 @@
         Another way to further your understanding of your potential users is through personas. Amy J. Ko’s <em>How to Define Problems</em> defines personas as “fictional people that you’ve described that attempt to capture the different types of people you might design for.” But despite the people in your persona being fictional, the contents of your persona are not, as they are grounded in your prior research and conversations with potential users—you cannot solve something that is fictional. This allows you to take all the research you’ve done on your target audience and synthesize it into one or two “people” to help remind you of your design goals throughout the process. In DS4, we were tasked with redesigning Seemingly Overzealous (SO) and Carolina Cones’ (CC) webpages, two ice cream shops located in Davidson and Cornelius, respectively. Once we finished looking into each shop and reviewing what each one had to offer, we created two personas—Jimmy Smith for SO and Laura Park for CC—which gave me a concrete reference for our design goals and holding true to them.
       </p>
 
-      <!-- Replace src with your persona / DS1 or DS4 image, or remove if not needed here -->
-      <figure>
-        <img src="images/manifesto-personas.png" alt="User personas created for Seemingly Overzealous and Carolina Cones" />
-        <figcaption>Synthesizing user research into concrete personas (Jimmy Smith &amp; Laura Park) to anchor design goals.</figcaption>
-      </figure>
-
       <h2>2. Sketch, Sketch, Sketch!</h2>
       <p>
         After understanding your users, it’s time to put any ideas you have onto paper. I found this incredibly helpful throughout the semester despite originally thinking that I didn’t have it in me. When Ko said, “I believe creative thinking is an inherently divergent, generative activity that all people can do,” I took that with a heavy grain of salt. I always viewed myself as someone who isn’t the most artistic (I’m still not) or not “creative” in a sense because I always viewed creativity as this grand concept. But as the semester progressed and we got into more and more sketches with our Design Sprints, I realized that being creative starts with those little flashes of thought. I went from struggling to figure out my final sketch for Carrburritos in DS1 to enjoying every second of sketching for SO and CC.
@@ -300,13 +320,22 @@
         Other than the fun side to it, sketching enabled me to not be afraid of a “bad” design, as you can’t judge a design until you have one. Every sketch reflects one attempt at the problem you’re trying to solve, and the more attempts you make, the closer you’ll get to solving the problem. There were sketches that I absolutely loved and there were sketches that I felt didn’t correlate with our design needs, and that was totally fine as it allowed me to be aware of what I wanted carried into later stages of the design process and what I did not. My fellow teammates’ sketches were extremely helpful as well, as they brought in numerous perspectives, and in both DS1 and DS4 we found ourselves merging different elements of each person’s design to create our final prototypes.
       </p>
 
-      <!-- Replace src with your sketching image -->
       <figure>
-        <img src="images/manifesto-sketches.png" alt="Early wireframe sketches from Design Sprints 1 and 4" />
-        <figcaption>Divergent sketching allowed our team to explore multiple directions and merge our strongest ideas.</figcaption>
+        <div class="side-by-side">
+          <img src="images/ds1%20sketch.jpeg" alt="Carrburritos About Us sketch in Design Sprint 1" />
+          <img src="images/ds4%20sketch.jpeg" alt="Seemingly Overzealous Menu/Flavors sketch in Design Sprint 4" />
+        </div>
+        <figcaption>Carrburritos About Us sketch in DS 1 (Left) Seemingly Overzealous Menu/Flavors sketch (Right)</figcaption>
       </figure>
 
       <h2>3. Different Technologies, Different Purposes</h2>
+      <figure>
+        <div class="side-by-side">
+          <img src="images/ds3%20vr%20aframe.jpeg" alt="Mars VR simulation from Design Sprint 3" />
+          <img src="images/d2%20vis%20html-css.jpeg" alt="Global Emissions Visualization from Design Sprint 2" />
+        </div>
+        <figcaption>Mars VR simulation from DS3 (Left) and Global Emissions Vis from DS2 (Right)</figcaption>
+      </figure>
       <p>
         Another thing I took away from this semester was the importance of understanding the technology used to design just as much as your users. In PBSoffbook’s <em>The Universal Arts of Graphic Design</em>, they describe graphic design as “using words and images to convey a message.” That on its own is extremely vague, but what distinguishes it are the mediums that go into graphic design, such as color theory, typography, and how to create a grid. The same applies to web design, data visualizations, and all other subsectors of design—they each have their own standards, practices, and technologies that make them their own.
       </p>
@@ -316,7 +345,33 @@
 
       <h2>4. Callback to the User: Evaluations &amp; User Feedback</h2>
       <p>
-        Evaluations and user feedback are the embodiment of the “Human” in HCI. Regardless of the number of interviews you conducted or the number of personas you created, in order for you to truly know the success behind your design, you must return back to your target users to review your work.
+        Evaluations and User Feedback are the embodiment of the “Human” in HCI. Regardless of the number of interviews you conducted or the number of personas you created, in order for you to truly know the success behind your design, you must return back to your target users to review your work.
       </p>
+      <figure>
+        <img src="images/rafae%20user%20testing.jpeg" alt="User testing session for Design Sprint evaluations" />
+        <figcaption>Gathering user feedback during prototype evaluations.</figcaption>
+      </figure>
       <p>
-        I found user feedback extremely valuable to the design process, as I am able to see how well I prioritized users in my work and use it as an opportunity to grow and respond accordingly to their feedback. To quote from my DS4 write-up, where we conducted evaluations for people to check out our Figma prototypes: “We not only wanted to know if our prototypes were decently usable, but also we wanted to know what feelings/emotions are brought out when looking at these prototypes. Therefore we decided to conduct a mixture of quantitative (specific task completion on
+        I found user feedback extremely valuable to the design process as I am able to see how well I was able to prioritize users in my work and use it as an opportunity to grow and respond accordingly to their feedback. To quote from my DS4 write-up where we conducted evaluations for people to check out our Figma prototypes, “We not only wanted to know if our prototypes were decently usable but also we wanted to know what feelings/emotions are brought out when looking at these prototypes. Therefore we decided to conduct a mixture of quantitative (specific task completion on each prototype) and qualitative (reflective questions on their experience with the two prototypes) questions.” Thanks to the NN/G readings on Usability Testing &amp; Heuristic Evaluations, we were able to make informed decisions about our evaluation plans and get fruitful feedback from participants to implement in our prototypes. This continual focus on the user not only leads to a better user experience to your design but it also displays care and your commitment to solving someone’s problems with your design which I care about dearly.
+      </p>
+
+      <h2>5. Only the Beginning: Reflecting on Your Work</h2>
+      <p>
+        Throughout every DS write-up, one of the areas we had to touch on was to reflect back on our work and think on the things we did well, what we could improve on, and what we would do if we had more time. I originally viewed this section as the conclusion of our write-up, and in some sense it is as you do this one you finish all the components of the DS, but at the end of DS4 I viewed it as more of a reckoning if anything. I’ve come to realize that designs are never truly finished. Like yes on one hand the assignment itself is due and that specific piece of work has concluded but the ideas that arose from it never have a deadline and are rather blooming. Every design is an unfinished project, no matter how good it is. That’s why even the biggest products still get updates, changes, and tweaks. I feel like this piece in the design process is what distinguishes a good designer from a great one as you’re able to come to terms with your current design and think, “what are some areas that both this design and I can grow?” Because the more you expand on designs with users constantly at the forefront, the more you expand on your skillset as a designer.
+      </p>
+
+      <h2><strong>Conclusion</strong></h2>
+      <p></p>
+    </article>
+
+    <nav class="page-nav" aria-label="Page navigation">
+      <a href="index.html">← Back to CSC 363 Overview</a>
+      <a href="sprint-1.html">Next: Design Sprint #1 →</a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <p>CSC 363 Final · Jesse Carr</p>
+  </footer>
+</body>
+</html>
